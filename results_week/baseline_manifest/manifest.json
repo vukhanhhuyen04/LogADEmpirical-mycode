@@ -389,7 +389,7 @@
       "bytes": 8685,
       "sha256": "26e13c33111a1aad6a8f3681a70deac616d56cb5fdb3ca78386ea0a853239653"
     },
-    "note": "TP/TN/FP/FN lấy từ file logger riêng của PLELog `logs/bgl_0_rd-50_mcs-100_ms--1_hidden_100_layer_1` (copy: artifacts/bgl/plelog/); stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. Chưa có dự đoán từng cửa sổ.",
+    "note": "TP/TN/FP/FN lấy từ file logger riêng của PLELog `logs/bgl_0_rd-50_mcs-100_ms--1_hidden_100_layer_1` (copy: artifacts/bgl/plelog/); stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. Dự đoán từng cửa sổ tái tạo bằng regen_plelog.py (TP/FP đếm theo luật gốc: nhãn của cửa sổ con đầu tiên bị gắn cờ).",
     "metrics": {
       "precision": 60.212146422628955,
       "recall": 96.30738522954091,
@@ -405,7 +405,39 @@
       "bytes": 53561,
       "date": "2026-10-04 11:22"
     },
-    "predictions": null
+    "predictions": {
+      "dataset": "bgl",
+      "model": "plelog",
+      "config": "experimental_results/full/random/bgl/20/plelog/parameters.txt",
+      "checkpoint": "experimental_results/full/random/bgl/20/plelog/model",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 47135,
+      "n_test_instances": 30494,
+      "n_abnormal_patterns": 4272,
+      "recomputed": {
+        "TP": 2895,
+        "TN": 42216,
+        "FP": 1913,
+        "FN": 111
+      },
+      "original_log": "logs/bgl_0_rd-50_mcs-100_ms--1_hidden_100_layer_1",
+      "original": {
+        "TP": 2895,
+        "TN": 42216,
+        "FP": 1913,
+        "FN": 111
+      },
+      "match": true,
+      "threshold": 0.5,
+      "confusion_window_label_vs_pred": {
+        "TP": 2929,
+        "TN": 42250,
+        "FP": 1879,
+        "FN": 77
+      },
+      "rule": "pred = any 10-line sub-window pattern predicted abnormal (score = max P(abnormal) over sub-windows). Original TP/FP counting uses the label of the FIRST flagged sub-window, so `recomputed` follows that rule; confusion_window_label_vs_pred uses the window label."
+    }
   },
   {
     "dataset": "tbird",
@@ -789,7 +821,7 @@
       "bytes": 99,
       "sha256": "7886e81d6388cbc5e37d56d3d36d3afa7ba173bc35f0f66b0b0f2d41b151cc29"
     },
-    "note": "TP/TN/FP/FN lấy từ file logger riêng của PLELog `logs/tdb_0_rd-50_mcs-100_ms--1_hidden_100_layer_1` (copy: artifacts/tbird/plelog/); stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. Chưa có dự đoán từng cửa sổ.",
+    "note": "TP/TN/FP/FN lấy từ file logger riêng của PLELog `logs/tdb_0_rd-50_mcs-100_ms--1_hidden_100_layer_1` (copy: artifacts/tbird/plelog/); stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. Dự đoán từng cửa sổ tái tạo bằng regen_plelog.py (TP/FP đếm theo luật gốc: nhãn của cửa sổ con đầu tiên bị gắn cờ).",
     "metrics": {
       "precision": 64.70588235294117,
       "recall": 68.75,
@@ -805,6 +837,38 @@
       "bytes": 113579,
       "date": "2026-10-09 07:44"
     },
-    "predictions": null
+    "predictions": {
+      "dataset": "tbird",
+      "model": "plelog",
+      "config": "experimental_results/full/random/tbird/20/plelog/parameters.txt",
+      "checkpoint": "experimental_results/full/random/tbird/20/plelog/model",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 99997,
+      "n_test_instances": 522279,
+      "n_abnormal_patterns": 177,
+      "recomputed": {
+        "TP": 33,
+        "TN": 99931,
+        "FP": 18,
+        "FN": 15
+      },
+      "original_log": "logs/tdb_0_rd-50_mcs-100_ms--1_hidden_100_layer_1",
+      "original": {
+        "TP": 33,
+        "TN": 99931,
+        "FP": 18,
+        "FN": 15
+      },
+      "match": true,
+      "threshold": 0.5,
+      "confusion_window_label_vs_pred": {
+        "TP": 42,
+        "TN": 99940,
+        "FP": 9,
+        "FN": 6
+      },
+      "rule": "pred = any 10-line sub-window pattern predicted abnormal (score = max P(abnormal) over sub-windows). Original TP/FP counting uses the label of the FIRST flagged sub-window, so `recomputed` follows that rule; confusion_window_label_vs_pred uses the window label."
+    }
   }
 ]

@@ -140,7 +140,7 @@ def main():
                     shutil.copy(lp, OUT + "artifacts/{}/plelog/{}".format(ds, os.path.basename(lp) + ".txt"))
                     row["note"] = ("TP/TN/FP/FN lấy từ file logger riêng của PLELog `%s` (copy: artifacts/%s/plelog/); "
                                    "stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. "
-                                   "Chưa có dự đoán từng cửa sổ." % (lp, ds))
+                                   "Dự đoán từng cửa sổ tái tạo bằng regen_plelog.py (TP/FP đếm theo luật gốc: nhãn của cửa sổ con đầu tiên bị gắn cờ)." % (lp, ds))
             else:
                 row["metrics"], row["log"] = {}, None
             pj = OUT + "predictions/{}_{}.json".format(ds, model)
@@ -185,8 +185,6 @@ def main():
             g = lambda k, f="{}": f.format(m[k]) if k in m else "–"
             ck = r["checkpoint"]
             pred = "–" if not p else ("khớp log (%d cửa sổ)" % p["n_test_windows"] if p.get("match") else "KHÔNG khớp")
-            if r["key"] == "plelog":
-                pred = "chưa tái tạo (có số đếm)"
             L.append("| {} | {} | {} | {} | {} | {} | {} | {} | {} | {} | {} |".format(
                 r["model"], g("TP"), g("TN"), g("FP"), g("FN"), g("precision", "{:.3f}%"), g("recall", "{:.3f}%"),
                 g("f1", "{:.3f}%"), "`%s`" % r["log"]["name"].split(":")[-1].strip() if r["log"] else "**không có**",

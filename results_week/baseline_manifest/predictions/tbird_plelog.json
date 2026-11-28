@@ -1,0 +1,33 @@
+{
+  "dataset": "tbird",
+  "model": "plelog",
+  "config": "experimental_results/full/random/tbird/20/plelog/parameters.txt",
+  "checkpoint": "experimental_results/full/random/tbird/20/plelog/model",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 99997,
+  "n_test_instances": 522279,
+  "n_abnormal_patterns": 177,
+  "recomputed": {
+    "TP": 33,
+    "TN": 99931,
+    "FP": 18,
+    "FN": 15
+  },
+  "original_log": "logs/tdb_0_rd-50_mcs-100_ms--1_hidden_100_layer_1",
+  "original": {
+    "TP": 33,
+    "TN": 99931,
+    "FP": 18,
+    "FN": 15
+  },
+  "match": true,
+  "threshold": 0.5,
+  "confusion_window_label_vs_pred": {
+    "TP": 42,
+    "TN": 99940,
+    "FP": 9,
+    "FN": 6
+  },
+  "rule": "pred = any 10-line sub-window pattern predicted abnormal (score = max P(abnormal) over sub-windows). Original TP/FP counting uses the label of the FIRST flagged sub-window, so `recomputed` follows that rule; confusion_window_label_vs_pred uses the window label."
+}

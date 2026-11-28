@@ -1,0 +1,33 @@
+{
+  "dataset": "bgl",
+  "model": "plelog",
+  "config": "experimental_results/full/random/bgl/20/plelog/parameters.txt",
+  "checkpoint": "experimental_results/full/random/bgl/20/plelog/model",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 47135,
+  "n_test_instances": 30494,
+  "n_abnormal_patterns": 4272,
+  "recomputed": {
+    "TP": 2895,
+    "TN": 42216,
+    "FP": 1913,
+    "FN": 111
+  },
+  "original_log": "logs/bgl_0_rd-50_mcs-100_ms--1_hidden_100_layer_1",
+  "original": {
+    "TP": 2895,
+    "TN": 42216,
+    "FP": 1913,
+    "FN": 111
+  },
+  "match": true,
+  "threshold": 0.5,
+  "confusion_window_label_vs_pred": {
+    "TP": 2929,
+    "TN": 42250,
+    "FP": 1879,
+    "FN": 77
+  },
+  "rule": "pred = any 10-line sub-window pattern predicted abnormal (score = max P(abnormal) over sub-windows). Original TP/FP counting uses the label of the FIRST flagged sub-window, so `recomputed` follows that rule; confusion_window_label_vs_pred uses the window label."
+}

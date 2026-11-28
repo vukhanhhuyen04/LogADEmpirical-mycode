@@ -1,0 +1,4 @@
+test instances: 522279 (file experimental_results/full/random/tbird/20/plelog/train-7/rd-50_mcs-100_ms-100_random-6/test-hdfs)
+patterns: 522279 | predicted abnormal: 177 (32s)
+recomputed  TP/TN/FP/FN = (33, 99931, 18, 15)
+original log TP/TN/FP/FN = (33, 99931, 18, 15) -> MATCH
