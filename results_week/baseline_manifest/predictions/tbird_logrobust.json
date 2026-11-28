@@ -1,0 +1,25 @@
+{
+  "dataset": "tbird",
+  "model": "logrobust",
+  "config": "experimental_results/full/random/tbird/20/logrobust/parameters.txt",
+  "checkpoint": "experimental_results/full/random/tbird/20/logrobust/logrobust.pth",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 99997,
+  "recomputed": {
+    "TP": 42,
+    "TN": 99945,
+    "FP": 4,
+    "FN": 6
+  },
+  "original_log": "logrobust_tbird_20261009_231613.log",
+  "original": {
+    "TP": 42,
+    "TN": 99945,
+    "FP": 4,
+    "FN": 6
+  },
+  "match": true,
+  "seconds": 219.5,
+  "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+}

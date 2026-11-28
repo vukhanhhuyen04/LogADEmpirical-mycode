@@ -1,0 +1,27 @@
+{
+  "dataset": "tbird",
+  "model": "deeplog",
+  "config": "experimental_results/full/random/tbird/20/deeplog/parameters.txt",
+  "checkpoint": "experimental_results/full/random/tbird/20/deeplog/deeplog.pth",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 99997,
+  "recomputed": {
+    "TP": 48,
+    "TN": 43915,
+    "FP": 56034,
+    "FN": 0
+  },
+  "original_log": "deeplog_tbird_20261008_214639.log",
+  "original": {
+    "TP": 48,
+    "TN": 43915,
+    "FP": 56034,
+    "FN": 0
+  },
+  "match": true,
+  "seconds": 120.6,
+  "rule": "flag = score(max rank of next template over sub-windows) > g",
+  "g": 9,
+  "best_threshold_in_log": 9
+}

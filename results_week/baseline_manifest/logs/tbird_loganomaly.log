@@ -1,0 +1,2 @@
+config: ../../results_week/loganomaly_tbird_kaggle/model/parameters.txt | checkpoint: ../../results_week/loganomaly_tbird_kaggle/model/loganomaly.pth | vocab size 2511
+test windows 99997 unique 80840 abnormal 48

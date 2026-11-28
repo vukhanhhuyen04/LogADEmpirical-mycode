@@ -1,0 +1,25 @@
+{
+  "dataset": "bgl",
+  "model": "cnn",
+  "config": "experimental_results/full/random/bgl/20/cnn/parameters.txt",
+  "checkpoint": "experimental_results/full/random/bgl/20/cnn/cnn.pth",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 47135,
+  "recomputed": {
+    "TP": 2926,
+    "TN": 42375,
+    "FP": 1754,
+    "FN": 80
+  },
+  "original_log": "cnn_20261001_215920.log",
+  "original": {
+    "TP": 2926,
+    "TN": 42375,
+    "FP": 1754,
+    "FN": 80
+  },
+  "match": true,
+  "seconds": 15.6,
+  "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+}

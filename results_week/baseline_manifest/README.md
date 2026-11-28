@@ -1,0 +1,17 @@
+# Hồ sơ bảng baseline BGL / Thunderbird (bản nhẹ)
+
+Mỗi dòng baseline (5 mô hình × 2 bộ dữ liệu; cửa sổ 20, bước 20, chia theo thời gian 80/20) có cấu hình, log, checkpoint và dự đoán gốc.
+
+| Thành phần | Nằm ở đâu |
+|---|---|
+| Bảng tổng hợp (chỉ số, tên log, SHA-256 checkpoint, SHA-256 `train.pkl`/`test.pkl`) | `manifest.md`, `manifest.csv`, `manifest.json` |
+| Cấu hình (`parameters.txt`), `train_log.csv`, `valid_log.csv`, `*-leadtime.txt` | `artifacts/<bộ>/<mô hình>/` |
+| Dự đoán từng cửa sổ (`window_idx,label,pred,score`; thứ tự = thứ tự `test.pkl`, không phải thời gian) | `predictions/<bộ>_<mô hình>.csv` + `.json` (đối chiếu với log gốc) |
+| Nhật ký chạy tái tạo | `logs/` |
+| Mã | `build_manifest.py`, `regen_predictions.py`, `run_all_regen.sh`, `../kaggle/regen_loganomaly_tbird.ipynb` |
+
+**Không đưa lên git** (quá nặng, tái tạo được hoặc có SHA-256 để đối chiếu): log huấn luyện gốc (`run_logs.tar.gz`), checkpoint `.pth`, `train.pkl`/`test.pkl`, vocab, dữ liệu. `manifest.md` ghi tên và SHA-256 của chúng; `build_manifest.py` cần các file này khi chạy lại.
+
+Kết quả đối chiếu: 7 dòng (BGL: DeepLog, LogAnomaly, LogRobust, CNN; Thunderbird: DeepLog, LogRobust, CNN) tái tạo khớp từng số TP/TN/FP/FN với log gốc. Chưa có: LogAnomaly–Thunderbird (chạy Kaggle bằng `../kaggle/regen_loganomaly_tbird.ipynb`); PLELog không tái tạo được (log không có số đếm).
+
+Chạy lại: từ `log-anomaly-detection/LogADEmpirical/`: `python results_week/baseline_manifest/regen_predictions.py --dataset bgl --model deeplog`.

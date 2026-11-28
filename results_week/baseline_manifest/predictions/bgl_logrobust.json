@@ -1,0 +1,25 @@
+{
+  "dataset": "bgl",
+  "model": "logrobust",
+  "config": "experimental_results/full/random/bgl/20/logrobust/parameters.txt",
+  "checkpoint": "experimental_results/full/random/bgl/20/logrobust/logrobust.pth",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 47135,
+  "recomputed": {
+    "TP": 2889,
+    "TN": 43963,
+    "FP": 166,
+    "FN": 117
+  },
+  "original_log": "logrobust_20261001_160459.log",
+  "original": {
+    "TP": 2889,
+    "TN": 43963,
+    "FP": 166,
+    "FN": 117
+  },
+  "match": true,
+  "seconds": 14.8,
+  "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+}

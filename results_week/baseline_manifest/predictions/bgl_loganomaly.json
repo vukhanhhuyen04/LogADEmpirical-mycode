@@ -1,0 +1,27 @@
+{
+  "dataset": "bgl",
+  "model": "loganomaly",
+  "config": "experimental_results/full/random/bgl/20/loganomaly/parameters.txt",
+  "checkpoint": "experimental_results/full/random/bgl/20/loganomaly/loganomaly.pth",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 47135,
+  "recomputed": {
+    "TP": 2912,
+    "TN": 26180,
+    "FP": 17949,
+    "FN": 94
+  },
+  "original_log": "loganomaly_20261003_235349.log",
+  "original": {
+    "TP": 2912,
+    "TN": 26180,
+    "FP": 17949,
+    "FN": 94
+  },
+  "match": true,
+  "seconds": 115.9,
+  "rule": "flag = score(max rank of next template over sub-windows) > g",
+  "g": 9,
+  "best_threshold_in_log": 9
+}

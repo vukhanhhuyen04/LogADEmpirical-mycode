@@ -1,0 +1,14 @@
+config: experimental_results/full/random/bgl/20/deeplog/parameters.txt | checkpoint: experimental_results/full/random/bgl/20/deeplog/deeplog.pth | vocab size 537
+test windows 47135 unique 18274 abnormal 3006
+  2000/18274 windows done (0s)
+  4000/18274 windows done (1s)
+  6000/18274 windows done (1s)
+  8000/18274 windows done (2s)
+  10000/18274 windows done (2s)
+  12000/18274 windows done (2s)
+  14000/18274 windows done (3s)
+  16000/18274 windows done (3s)
+  18000/18274 windows done (4s)
+  18274/18274 windows done (4s)
+recomputed  TP/TN/FP/FN = (2952, 22261, 21868, 54)
+original log TP/TN/FP/FN = (2952, 22261, 21868, 54) -> MATCH

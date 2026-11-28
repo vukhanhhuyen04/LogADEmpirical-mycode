@@ -1,0 +1,25 @@
+{
+  "dataset": "tbird",
+  "model": "cnn",
+  "config": "experimental_results/full/random/tbird/20/cnn/parameters.txt",
+  "checkpoint": "experimental_results/full/random/tbird/20/cnn/cnn.pth",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 99997,
+  "recomputed": {
+    "TP": 34,
+    "TN": 99943,
+    "FP": 6,
+    "FN": 14
+  },
+  "original_log": "eval_cnn_tbird.log",
+  "original": {
+    "TP": 34,
+    "TN": 99943,
+    "FP": 6,
+    "FN": 14
+  },
+  "match": true,
+  "seconds": 235.1,
+  "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+}

@@ -1,0 +1,27 @@
+{
+  "dataset": "bgl",
+  "model": "deeplog",
+  "config": "experimental_results/full/random/bgl/20/deeplog/parameters.txt",
+  "checkpoint": "experimental_results/full/random/bgl/20/deeplog/deeplog.pth",
+  "device": "cpu",
+  "torch": "2.14.0",
+  "n_test_windows": 47135,
+  "recomputed": {
+    "TP": 2952,
+    "TN": 22261,
+    "FP": 21868,
+    "FN": 54
+  },
+  "original_log": "deeplog_20261001_152226.log",
+  "original": {
+    "TP": 2952,
+    "TN": 22261,
+    "FP": 21868,
+    "FN": 54
+  },
+  "match": true,
+  "seconds": 4.7,
+  "rule": "flag = score(max rank of next template over sub-windows) > g",
+  "g": 9,
+  "best_threshold_in_log": 9
+}

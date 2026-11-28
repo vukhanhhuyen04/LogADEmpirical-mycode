@@ -1,0 +1,776 @@
+[
+  {
+    "dataset": "bgl",
+    "model": "DeepLog",
+    "key": "deeplog",
+    "config": {
+      "path": "experimental_results/full/random/bgl/20/deeplog/parameters.txt",
+      "bytes": 1712,
+      "sha256": "ace9a7fbef70cbcc222465b9b12768c306b58f20a17e478e2d0b6aff58b59598"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/bgl/20/deeplog/deeplog.pth",
+      "bytes": 1292930,
+      "sha256": "0042ea3e125132dcf3f3d7a297ce730beb92ac8a058221e8e982cf247b2fb2c3"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/bgl/20/deeplog_vocab.pkl",
+      "bytes": 10880,
+      "sha256": "ce07cca10a9bf77dc1902ec92698de873fbd31006f10e28009406e9e97d0b315"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/bgl/20/train.pkl",
+      "bytes": 96850178,
+      "sha256": "1d373816b200b6fd5cef241234574ceca2d559f9cc798a94d348fe0657bf005c"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/bgl/20/test.pkl",
+      "bytes": 23576880,
+      "sha256": "a1fc05ef367897c1a320167776aaafb987a72bcca93e9d04909e6d3682dd1899"
+    },
+    "train_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/deeplog/train_log.csv",
+      "bytes": 3756,
+      "sha256": "4fababf0cfe8125d7b0f7d135990308561019125e5b57ed6b52ce830f9144010"
+    },
+    "valid_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/deeplog/valid_log.csv",
+      "bytes": 3717,
+      "sha256": "fa3e43c9983bceff1ce470bf77f054ca55dab73ed6f0f0568a2ae77af29566e1"
+    },
+    "leadtime": {
+      "path": "experimental_results/full/random/bgl/20/deeplog-leadtime.txt",
+      "bytes": 3744,
+      "sha256": "883587e6c4a07c42ee8996c6cddb395b88982905fbc7d1eccae4c4bb377c5817"
+    },
+    "note": "",
+    "metrics": {
+      "TP": 2952,
+      "TN": 22261,
+      "FP": 21868,
+      "FN": 54,
+      "precision": 11.894,
+      "recall": 98.204,
+      "f1": 21.218,
+      "best_threshold": 9,
+      "lead_time": 11.16,
+      "last_epoch_started": 99
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/deeplog_20261001_152226.log",
+      "bytes": 13117246,
+      "date": "2026-10-01 16:00"
+    },
+    "predictions": {
+      "dataset": "bgl",
+      "model": "deeplog",
+      "config": "experimental_results/full/random/bgl/20/deeplog/parameters.txt",
+      "checkpoint": "experimental_results/full/random/bgl/20/deeplog/deeplog.pth",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 47135,
+      "recomputed": {
+        "TP": 2952,
+        "TN": 22261,
+        "FP": 21868,
+        "FN": 54
+      },
+      "original_log": "deeplog_20261001_152226.log",
+      "original": {
+        "TP": 2952,
+        "TN": 22261,
+        "FP": 21868,
+        "FN": 54
+      },
+      "match": true,
+      "seconds": 4.7,
+      "rule": "flag = score(max rank of next template over sub-windows) > g",
+      "g": 9,
+      "best_threshold_in_log": 9
+    }
+  },
+  {
+    "dataset": "bgl",
+    "model": "LogAnomaly",
+    "key": "loganomaly",
+    "config": {
+      "path": "experimental_results/full/random/bgl/20/loganomaly/parameters.txt",
+      "bytes": 1730,
+      "sha256": "a0f23f9e121f328945c22f7a798338298439370ce714b0055afc76eff60f1be1"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/bgl/20/loganomaly/loganomaly.pth",
+      "bytes": 3417461,
+      "sha256": "c44a8136376e59bc7ef7ec547021debba0b5d64feba50938757259e197fc0681"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/bgl/20/loganomaly_vocab.pkl",
+      "bytes": 4830668,
+      "sha256": "66adce365d3354a50d9a3d2711c4fc0b1a95c60553fdf4426526228e450eae91"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/bgl/20/train.pkl",
+      "bytes": 96850178,
+      "sha256": "1d373816b200b6fd5cef241234574ceca2d559f9cc798a94d348fe0657bf005c"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/bgl/20/test.pkl",
+      "bytes": 23576880,
+      "sha256": "a1fc05ef367897c1a320167776aaafb987a72bcca93e9d04909e6d3682dd1899"
+    },
+    "train_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/loganomaly/train_log.csv",
+      "bytes": 3757,
+      "sha256": "039d813f9e4bab2f6b651f0d8e991bbcad87d2216f5103fc4215783e074f8e31"
+    },
+    "valid_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/loganomaly/valid_log.csv",
+      "bytes": 3720,
+      "sha256": "9b10aa2193dc53f43b836271261a35d92d5bb55ae97d4513acde005628ec1695"
+    },
+    "leadtime": {
+      "path": "experimental_results/full/random/bgl/20/loganomaly-leadtime.txt",
+      "bytes": 3627,
+      "sha256": "5f0670e6a5513b5dcb37b3b707637e83f843d1b703176d586a68f59f39d51d51"
+    },
+    "note": "",
+    "metrics": {
+      "TP": 2912,
+      "TN": 26180,
+      "FP": 17949,
+      "FN": 94,
+      "precision": 13.959,
+      "recall": 96.873,
+      "f1": 24.402,
+      "best_threshold": 9,
+      "lead_time": 11.304,
+      "last_epoch_started": 99
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/loganomaly_20261003_235349.log",
+      "bytes": 21104539,
+      "date": "2026-10-04 11:18"
+    },
+    "predictions": {
+      "dataset": "bgl",
+      "model": "loganomaly",
+      "config": "experimental_results/full/random/bgl/20/loganomaly/parameters.txt",
+      "checkpoint": "experimental_results/full/random/bgl/20/loganomaly/loganomaly.pth",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 47135,
+      "recomputed": {
+        "TP": 2912,
+        "TN": 26180,
+        "FP": 17949,
+        "FN": 94
+      },
+      "original_log": "loganomaly_20261003_235349.log",
+      "original": {
+        "TP": 2912,
+        "TN": 26180,
+        "FP": 17949,
+        "FN": 94
+      },
+      "match": true,
+      "seconds": 115.9,
+      "rule": "flag = score(max rank of next template over sub-windows) > g",
+      "g": 9,
+      "best_threshold_in_log": 9
+    }
+  },
+  {
+    "dataset": "bgl",
+    "model": "LogRobust",
+    "key": "logrobust",
+    "config": {
+      "path": "experimental_results/full/random/bgl/20/logrobust/parameters.txt",
+      "bytes": 1725,
+      "sha256": "a638d5e9f400c0c19ff869feb3c5d9fdf0ea9818e225e2c3300680852b02e4df"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/bgl/20/logrobust/logrobust.pth",
+      "bytes": 3487579,
+      "sha256": "4b019cc8cbc3e381e0ccaf18534243f9354d37afa913f5705589a9b418bfdb3c"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/bgl/20/logrobust_vocab.pkl",
+      "bytes": 4838343,
+      "sha256": "dee9caf5887c2aec585a730b621e31e5b11d0ac54abac4e25fd6716d86757812"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/bgl/20/train.pkl",
+      "bytes": 96850178,
+      "sha256": "1d373816b200b6fd5cef241234574ceca2d559f9cc798a94d348fe0657bf005c"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/bgl/20/test.pkl",
+      "bytes": 23576880,
+      "sha256": "a1fc05ef367897c1a320167776aaafb987a72bcca93e9d04909e6d3682dd1899"
+    },
+    "train_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/logrobust/train_log.csv",
+      "bytes": 3432,
+      "sha256": "6fa0f14628b24d90027ecd44b43232c9889e97bba26926bb32c28aaf0247e694"
+    },
+    "valid_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/logrobust/valid_log.csv",
+      "bytes": 3401,
+      "sha256": "f55f838a010ff6b95f0cd3486b2310775ff747b641d626a996bd55a531850ddb"
+    },
+    "leadtime": {
+      "path": "experimental_results/full/random/bgl/20/logrobust-leadtime.txt",
+      "bytes": 3564,
+      "sha256": "01056a504f51f3a3d62860689d8518be8a2bd774eba2f2cd54b3f47168623b5f"
+    },
+    "note": "",
+    "metrics": {
+      "TP": 2889,
+      "TN": 43963,
+      "FP": 166,
+      "FN": 117,
+      "precision": 94.566,
+      "recall": 96.108,
+      "f1": 95.331,
+      "lead_time": 11.396,
+      "last_epoch_started": 85
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/logrobust_20261001_160459.log",
+      "bytes": 12581967,
+      "date": "2026-10-01 16:50"
+    },
+    "predictions": {
+      "dataset": "bgl",
+      "model": "logrobust",
+      "config": "experimental_results/full/random/bgl/20/logrobust/parameters.txt",
+      "checkpoint": "experimental_results/full/random/bgl/20/logrobust/logrobust.pth",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 47135,
+      "recomputed": {
+        "TP": 2889,
+        "TN": 43963,
+        "FP": 166,
+        "FN": 117
+      },
+      "original_log": "logrobust_20261001_160459.log",
+      "original": {
+        "TP": 2889,
+        "TN": 43963,
+        "FP": 166,
+        "FN": 117
+      },
+      "match": true,
+      "seconds": 14.8,
+      "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+    }
+  },
+  {
+    "dataset": "bgl",
+    "model": "CNN",
+    "key": "cnn",
+    "config": {
+      "path": "experimental_results/full/random/bgl/20/cnn/parameters.txt",
+      "bytes": 1687,
+      "sha256": "448a8a2fa9583c68e37db4d9a03538e5cb05d06b0bcb3ddc4046cd5ba6276caa"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/bgl/20/cnn/cnn.pth",
+      "bytes": 1855509,
+      "sha256": "5b0fe0d9c4361ce626914604da381179827131d526a045e2343dae8ffd9aaeaf"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/bgl/20/cnn_vocab.pkl",
+      "bytes": 4838337,
+      "sha256": "a445a8ec7998622c0354a8693b0c76e166edde7126c193d3dffe45c0b399531d"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/bgl/20/train.pkl",
+      "bytes": 96850178,
+      "sha256": "1d373816b200b6fd5cef241234574ceca2d559f9cc798a94d348fe0657bf005c"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/bgl/20/test.pkl",
+      "bytes": 23576880,
+      "sha256": "a1fc05ef367897c1a320167776aaafb987a72bcca93e9d04909e6d3682dd1899"
+    },
+    "train_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/cnn/train_log.csv",
+      "bytes": 2785,
+      "sha256": "b7065e06b10e73c7047a60a0993809b5e3d5b600dfa0ca83fa47167a1d686db2"
+    },
+    "valid_log_csv": {
+      "path": "experimental_results/full/random/bgl/20/cnn/valid_log.csv",
+      "bytes": 2754,
+      "sha256": "3db8d21c1c46eb1a5955b52450fdd4524e642dc1e8d5c7b11aeb491683dc22a8"
+    },
+    "leadtime": {
+      "path": "experimental_results/full/random/bgl/20/cnn-leadtime.txt",
+      "bytes": 3672,
+      "sha256": "3089f26bee84e178bac1aaa6f03311bcf8ea7c1d78ae99b614d5bb1063ba2440"
+    },
+    "note": "",
+    "metrics": {
+      "TP": 2926,
+      "TN": 42375,
+      "FP": 1754,
+      "FN": 80,
+      "precision": 62.521,
+      "recall": 97.339,
+      "f1": 76.138,
+      "lead_time": 11.32,
+      "last_epoch_started": 69
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/cnn_20261001_215920.log",
+      "bytes": 12403747,
+      "date": "2026-10-01 23:39"
+    },
+    "predictions": {
+      "dataset": "bgl",
+      "model": "cnn",
+      "config": "experimental_results/full/random/bgl/20/cnn/parameters.txt",
+      "checkpoint": "experimental_results/full/random/bgl/20/cnn/cnn.pth",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 47135,
+      "recomputed": {
+        "TP": 2926,
+        "TN": 42375,
+        "FP": 1754,
+        "FN": 80
+      },
+      "original_log": "cnn_20261001_215920.log",
+      "original": {
+        "TP": 2926,
+        "TN": 42375,
+        "FP": 1754,
+        "FN": 80
+      },
+      "match": true,
+      "seconds": 15.6,
+      "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+    }
+  },
+  {
+    "dataset": "bgl",
+    "model": "PLELog",
+    "key": "plelog",
+    "config": {
+      "path": "experimental_results/full/random/bgl/20/plelog/parameters.txt",
+      "bytes": 1698,
+      "sha256": "e96a48550ee7f954bc978eb1f40c10c3698307639646b9f1932b389922bc3df4"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/bgl/20/plelog/model",
+      "bytes": 3105745,
+      "sha256": "1cb52482d2986fe857fed3ebee2734e11c8affab9da8c53b7773387b2d8c90c9"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/bgl/20/plelog/vocab",
+      "bytes": 118639,
+      "sha256": "7432b539784630d9cf78f362a57061fc66cf2d5aaac368dfc2784056b2ea1a60"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/bgl/20/train.pkl",
+      "bytes": 96850178,
+      "sha256": "1d373816b200b6fd5cef241234574ceca2d559f9cc798a94d348fe0657bf005c"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/bgl/20/test.pkl",
+      "bytes": 23576880,
+      "sha256": "a1fc05ef367897c1a320167776aaafb987a72bcca93e9d04909e6d3682dd1899"
+    },
+    "train_log_csv": null,
+    "valid_log_csv": null,
+    "leadtime": {
+      "path": "experimental_results/full/random/bgl/20/plelog-leadtime.txt",
+      "bytes": 8685,
+      "sha256": "26e13c33111a1aad6a8f3681a70deac616d56cb5fdb3ca78386ea0a853239653"
+    },
+    "note": "PLELog chỉ in Precision/Recall/Specificity/F1 (không in TP/TN/FP/FN); không có dự đoán tái tạo.",
+    "metrics": {
+      "precision": 60.212146422628955,
+      "recall": 96.30738522954091,
+      "specificity": 0.9566498221124431,
+      "f1": 74.09777322754032
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/plelog_20261004_111908.log",
+      "bytes": 53561,
+      "date": "2026-10-04 11:22"
+    },
+    "predictions": null
+  },
+  {
+    "dataset": "tbird",
+    "model": "DeepLog",
+    "key": "deeplog",
+    "config": {
+      "path": "experimental_results/full/random/tbird/20/deeplog/parameters.txt",
+      "bytes": 1741,
+      "sha256": "806f221fedd38a4aa64135322f68e9002db604521fb4378dac8fe818b83cb22e"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/tbird/20/deeplog/deeplog.pth",
+      "bytes": 2706242,
+      "sha256": "9b1bf0fb23c47e5449952b13fea75759952b888350a6f87a74285e0f73d95384"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/tbird/20/deeplog_vocab.pkl",
+      "bytes": 48394,
+      "sha256": "63279ffb1a8cf6425e49855761c0c18104fc18ad3507281010bcae4c768b8239"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/tbird/20/train.pkl",
+      "bytes": 208069934,
+      "sha256": "c3a925e804d16c7a0b4e8f23e500ec5115c7663e0ce3d0d988f69451e8b937bc"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/tbird/20/test.pkl",
+      "bytes": 52055734,
+      "sha256": "e545d2b352c7c2884c30f0ea9ccbe5a84cbab7fbf9e2337e5e96967baada88e9"
+    },
+    "train_log_csv": {
+      "path": "experimental_results/full/random/tbird/20/deeplog/train_log.csv",
+      "bytes": 3744,
+      "sha256": "cd7dd07d5d9078e3e517d384146bc4c1651fa10024631e5e1201858f7284d075"
+    },
+    "valid_log_csv": {
+      "path": "experimental_results/full/random/tbird/20/deeplog/valid_log.csv",
+      "bytes": 3727,
+      "sha256": "c37fe6062f21b765dbf9a8331f1024ab28a5d824b9a3007022d58cad4443193c"
+    },
+    "leadtime": {
+      "path": "experimental_results/full/random/tbird/20/deeplog-leadtime.txt",
+      "bytes": 138,
+      "sha256": "2864f3e9ee9d3cc2ce5fce48a2e0fd5fbbd22d1b2f063f763a6e38092b4d978e"
+    },
+    "note": "Có 3 log deeplog_tbird: ...193216 (14 KB, chạy dở), ...193321, ...214639 (dùng). Chỉ 214639 là log có kết quả cuối được báo cáo.",
+    "metrics": {
+      "TP": 48,
+      "TN": 43915,
+      "FP": 56034,
+      "FN": 0,
+      "precision": 0.086,
+      "recall": 100.0,
+      "f1": 0.171,
+      "best_threshold": 9,
+      "lead_time": 12.457,
+      "last_epoch_started": 99
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/deeplog_tbird_20261008_214639.log",
+      "bytes": 38538294,
+      "date": "2026-10-09 00:04"
+    },
+    "predictions": {
+      "dataset": "tbird",
+      "model": "deeplog",
+      "config": "experimental_results/full/random/tbird/20/deeplog/parameters.txt",
+      "checkpoint": "experimental_results/full/random/tbird/20/deeplog/deeplog.pth",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 99997,
+      "recomputed": {
+        "TP": 48,
+        "TN": 43915,
+        "FP": 56034,
+        "FN": 0
+      },
+      "original_log": "deeplog_tbird_20261008_214639.log",
+      "original": {
+        "TP": 48,
+        "TN": 43915,
+        "FP": 56034,
+        "FN": 0
+      },
+      "match": true,
+      "seconds": 120.6,
+      "rule": "flag = score(max rank of next template over sub-windows) > g",
+      "g": 9,
+      "best_threshold_in_log": 9
+    }
+  },
+  {
+    "dataset": "tbird",
+    "model": "LogAnomaly",
+    "key": "loganomaly",
+    "config": {
+      "path": "../../results_week/loganomaly_tbird_kaggle/model/parameters.txt",
+      "bytes": 1686,
+      "sha256": "aad614e9e931600528ef68b6d1837cda91442b85029212a20cb531427365b122"
+    },
+    "checkpoint": {
+      "path": "../../results_week/loganomaly_tbird_kaggle/model/loganomaly.pth",
+      "bytes": 7806330,
+      "sha256": "8115488b7c8064a0fbe0a17e174cb9abfbdbd1e4ec58d11fb5f742bde20e67ac"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/tbird/20/loganomaly_vocab.pkl",
+      "bytes": 8007165,
+      "sha256": "a01d2b0cec5aff947a5b7988b28339f0fc9b33fd1ab6621d95804448d2143a55"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/tbird/20/train.pkl",
+      "bytes": 208069934,
+      "sha256": "c3a925e804d16c7a0b4e8f23e500ec5115c7663e0ce3d0d988f69451e8b937bc"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/tbird/20/test.pkl",
+      "bytes": 52055734,
+      "sha256": "e545d2b352c7c2884c30f0ea9ccbe5a84cbab7fbf9e2337e5e96967baada88e9"
+    },
+    "train_log_csv": {
+      "path": "../../results_week/loganomaly_tbird_kaggle/model/train_log.csv",
+      "bytes": 390,
+      "sha256": "bf4e27dff47bd4a07b9f9e58004a683f78d3ae0d74c387f62241d0598d21b5de"
+    },
+    "valid_log_csv": {
+      "path": "../../results_week/loganomaly_tbird_kaggle/model/valid_log.csv",
+      "bytes": 351,
+      "sha256": "9086df5b1407ae215283b2f3dcb0427d816e99469c8ba4204bb225f8413a5682"
+    },
+    "leadtime": null,
+    "note": "Số liệu = tổng 10 phần test chạy trên Kaggle (T4, 10 epoch). Bản chạy local loganomaly_tbird_20261010_115131.log không ra kết quả (không có checkpoint local).",
+    "metrics": {
+      "TP": 48,
+      "TN": 55663,
+      "FP": 44286,
+      "FN": 0,
+      "precision": 0.10826904858573555,
+      "recall": 100.0,
+      "f1": 0.21630390698931998,
+      "best_threshold": 9
+    },
+    "log": {
+      "name": "Kaggle: ../../results_week/loganomaly_tbird_kaggle/test_part0..9.log (10 files)",
+      "date": "2026-10-21"
+    },
+    "predictions": null
+  },
+  {
+    "dataset": "tbird",
+    "model": "LogRobust",
+    "key": "logrobust",
+    "config": {
+      "path": "experimental_results/full/random/tbird/20/logrobust/parameters.txt",
+      "bytes": 1754,
+      "sha256": "09684b9dfaa3a458f62c35b0cca00406ed760ec9c76fd574a70b57e315c6d36b"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/tbird/20/logrobust/logrobust.pth",
+      "bytes": 3484507,
+      "sha256": "423623cde04bea35bf722769a78626bbfd4352da64a90fdb1498661ec989388f"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/tbird/20/logrobust_vocab.pkl",
+      "bytes": 8007582,
+      "sha256": "283b673f5a030af52d26df1b813855a7050b6d48730fb9204ba872c539301a18"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/tbird/20/train.pkl",
+      "bytes": 208069934,
+      "sha256": "c3a925e804d16c7a0b4e8f23e500ec5115c7663e0ce3d0d988f69451e8b937bc"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/tbird/20/test.pkl",
+      "bytes": 52055734,
+      "sha256": "e545d2b352c7c2884c30f0ea9ccbe5a84cbab7fbf9e2337e5e96967baada88e9"
+    },
+    "train_log_csv": {
+      "path": "experimental_results/full/random/tbird/20/logrobust/train_log.csv",
+      "bytes": 1827,
+      "sha256": "a8e67d652242224268a6b65091be0683a8df48c049bb4d3084dfeb702bccf1a2"
+    },
+    "valid_log_csv": {
+      "path": "experimental_results/full/random/tbird/20/logrobust/valid_log.csv",
+      "bytes": 1789,
+      "sha256": "34d30cdad2d642b760a8423e1327feff6b02b816ffe9c2564863002b124697ac"
+    },
+    "leadtime": {
+      "path": "experimental_results/full/random/tbird/20/logrobust-leadtime.txt",
+      "bytes": 126,
+      "sha256": "a07b3b24b343cb28d6860374519a6045d49e77a472b04d59f6209646a0911dba"
+    },
+    "note": "",
+    "metrics": {
+      "TP": 42,
+      "TN": 99945,
+      "FP": 4,
+      "FN": 6,
+      "precision": 91.304,
+      "recall": 87.5,
+      "f1": 89.362,
+      "lead_time": 13.571,
+      "last_epoch_started": 44
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/logrobust_tbird_20261009_231613.log",
+      "bytes": 20998780,
+      "date": "2026-10-10 03:34"
+    },
+    "predictions": {
+      "dataset": "tbird",
+      "model": "logrobust",
+      "config": "experimental_results/full/random/tbird/20/logrobust/parameters.txt",
+      "checkpoint": "experimental_results/full/random/tbird/20/logrobust/logrobust.pth",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 99997,
+      "recomputed": {
+        "TP": 42,
+        "TN": 99945,
+        "FP": 4,
+        "FN": 6
+      },
+      "original_log": "logrobust_tbird_20261009_231613.log",
+      "original": {
+        "TP": 42,
+        "TN": 99945,
+        "FP": 4,
+        "FN": 6
+      },
+      "match": true,
+      "seconds": 219.5,
+      "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+    }
+  },
+  {
+    "dataset": "tbird",
+    "model": "CNN",
+    "key": "cnn",
+    "config": {
+      "path": "experimental_results/full/random/tbird/20/cnn/parameters.txt",
+      "bytes": 1716,
+      "sha256": "2bdf40f75142124974b2045462bc4358948098695ce1177cf11d00574ddd2d70"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/tbird/20/cnn/cnn.pth",
+      "bytes": 1852373,
+      "sha256": "b9e180a7216564775166c1f5e0479e44cead7926bdf50effc1b9677fb6514e5f"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/tbird/20/cnn_vocab.pkl",
+      "bytes": 8007576,
+      "sha256": "06798c3bd0f71322375eb225336af28cbcc525d0487d39e26cd32929a9c76f68"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/tbird/20/train.pkl",
+      "bytes": 208069934,
+      "sha256": "c3a925e804d16c7a0b4e8f23e500ec5115c7663e0ce3d0d988f69451e8b937bc"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/tbird/20/test.pkl",
+      "bytes": 52055734,
+      "sha256": "e545d2b352c7c2884c30f0ea9ccbe5a84cbab7fbf9e2337e5e96967baada88e9"
+    },
+    "train_log_csv": {
+      "path": "experimental_results/full/random/tbird/20/cnn/train_log.csv",
+      "bytes": 615,
+      "sha256": "184ded94820b2d45d59c3ac3b44f1101ab113eb43a2c561f6bfc2c5d79543862"
+    },
+    "valid_log_csv": {
+      "path": "experimental_results/full/random/tbird/20/cnn/valid_log.csv",
+      "bytes": 578,
+      "sha256": "0fba34dcb96e93ee0497c5e896ead18510aba150bd11302599825c1613e32313"
+    },
+    "leadtime": {
+      "path": "experimental_results/full/random/tbird/20/cnn-leadtime.txt",
+      "bytes": 96,
+      "sha256": "4c2c6ad8c8fc586d1b384da553c672a6cde4e72b3d78185917e3b92d9a83c434"
+    },
+    "note": "Log huấn luyện cnn_tbird_20261010_033425.log không có dòng kết quả cuối; kết quả lấy từ eval_cnn_tbird.log (chạy đánh giá lại).",
+    "metrics": {
+      "TP": 34,
+      "TN": 99943,
+      "FP": 6,
+      "FN": 14,
+      "precision": 85.0,
+      "recall": 70.833,
+      "f1": 77.273,
+      "lead_time": 13.344
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/eval_cnn_tbird.log",
+      "bytes": 31131,
+      "date": "2026-10-10 12:06"
+    },
+    "predictions": {
+      "dataset": "tbird",
+      "model": "cnn",
+      "config": "experimental_results/full/random/tbird/20/cnn/parameters.txt",
+      "checkpoint": "experimental_results/full/random/tbird/20/cnn/cnn.pth",
+      "device": "cpu",
+      "torch": "2.14.0",
+      "n_test_windows": 99997,
+      "recomputed": {
+        "TP": 34,
+        "TN": 99943,
+        "FP": 6,
+        "FN": 14
+      },
+      "original_log": "eval_cnn_tbird.log",
+      "original": {
+        "TP": 34,
+        "TN": 99943,
+        "FP": 6,
+        "FN": 14
+      },
+      "match": true,
+      "seconds": 235.1,
+      "rule": "flag = any sub-window argmax==abnormal (score = max P(abnormal) >= 0.5)"
+    }
+  },
+  {
+    "dataset": "tbird",
+    "model": "PLELog",
+    "key": "plelog",
+    "config": {
+      "path": "experimental_results/full/random/tbird/20/plelog/parameters.txt",
+      "bytes": 1725,
+      "sha256": "4c0c3453de81d2412b1ea23227d184986516be138fb873a7eba7be127e3e641a"
+    },
+    "checkpoint": {
+      "path": "experimental_results/full/random/tbird/20/plelog/model",
+      "bytes": 4496529,
+      "sha256": "81bd8a3f4aa405071aa674257bf86135ab2befec66c61dc647a641f0da41e0d9"
+    },
+    "vocab": {
+      "path": "experimental_results/full/random/tbird/20/plelog/vocab",
+      "bytes": 220235,
+      "sha256": "1174da805f0d4cebbc2555575a6caf93a389cf5033b92402d4034383dd7a7b9b"
+    },
+    "train_pkl": {
+      "path": "experimental_results/full/random/tbird/20/train.pkl",
+      "bytes": 208069934,
+      "sha256": "c3a925e804d16c7a0b4e8f23e500ec5115c7663e0ce3d0d988f69451e8b937bc"
+    },
+    "test_pkl": {
+      "path": "experimental_results/full/random/tbird/20/test.pkl",
+      "bytes": 52055734,
+      "sha256": "e545d2b352c7c2884c30f0ea9ccbe5a84cbab7fbf9e2337e5e96967baada88e9"
+    },
+    "train_log_csv": null,
+    "valid_log_csv": null,
+    "leadtime": {
+      "path": "experimental_results/full/random/tbird/20/plelog-leadtime.txt",
+      "bytes": 99,
+      "sha256": "7886e81d6388cbc5e37d56d3d36d3afa7ba173bc35f0f66b0b0f2d41b151cc29"
+    },
+    "note": "PLELog chỉ in Precision/Recall/Specificity/F1 (không in TP/TN/FP/FN); không có dự đoán tái tạo.",
+    "metrics": {
+      "precision": 64.70588235294117,
+      "recall": 68.75,
+      "specificity": 0.9998199081531581,
+      "f1": 66.66666666666667
+    },
+    "log": {
+      "name": "run_logs.tar.gz:run_logs/plelog_tbird_20261009_073548.log",
+      "bytes": 113579,
+      "date": "2026-10-09 07:44"
+    },
+    "predictions": null
+  }
+]
