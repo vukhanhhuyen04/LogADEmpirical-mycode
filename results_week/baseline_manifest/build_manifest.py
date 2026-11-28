@@ -32,6 +32,10 @@ LOG = {  # log of the run that produced the reported row
     ("tbird", "cnn"): "eval_cnn_tbird.log",
     ("tbird", "plelog"): "plelog_tbird_20261009_073548.log",
 }
+PLE_LOGGER = {  # PLELog writes TP/TN/FN/FP to its own logger file (project logs/), not to stdout
+    "bgl": "logs/bgl_0_rd-50_mcs-100_ms--1_hidden_100_layer_1",
+    "tbird": "logs/tdb_0_rd-50_mcs-100_ms--1_hidden_100_layer_1",
+}
 _sha_cache = {}
 
 
@@ -127,7 +131,16 @@ def main():
                     row["note"] = ("Có 3 log deeplog_tbird: ...193216 (14 KB, chạy dở), ...193321, ...214639 (dùng). "
                                    "Chỉ 214639 là log có kết quả cuối được báo cáo.")
                 if model == "plelog":
-                    row["note"] = "PLELog chỉ in Precision/Recall/Specificity/F1 (không in TP/TN/FP/FN); không có dự đoán tái tạo."
+                    lp = PLE_LOGGER[ds]
+                    c = re.findall(r"TP: (\d+), TN: (\d+), FN: (\d+), FP: (\d+)", open(lp, errors="ignore").read())[-1]
+                    tp, tn, fn, fp = map(int, c)  # NOTE the order in the PLELog logger line: TP, TN, FN, FP
+                    chk = 100 * tp / (tp + fp)
+                    assert abs(chk - row["metrics"]["precision"]) < 1e-3, "PLELog counts do not match the printed precision"
+                    row["metrics"].update(TP=tp, TN=tn, FP=fp, FN=fn)
+                    shutil.copy(lp, OUT + "artifacts/{}/plelog/{}".format(ds, os.path.basename(lp) + ".txt"))
+                    row["note"] = ("TP/TN/FP/FN lấy từ file logger riêng của PLELog `%s` (copy: artifacts/%s/plelog/); "
+                                   "stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. "
+                                   "Chưa có dự đoán từng cửa sổ." % (lp, ds))
             else:
                 row["metrics"], row["log"] = {}, None
             pj = OUT + "predictions/{}_{}.json".format(ds, model)
@@ -173,7 +186,7 @@ def main():
             ck = r["checkpoint"]
             pred = "–" if not p else ("khớp log (%d cửa sổ)" % p["n_test_windows"] if p.get("match") else "KHÔNG khớp")
             if r["key"] == "plelog":
-                pred = "không tái tạo"
+                pred = "chưa tái tạo (có số đếm)"
             L.append("| {} | {} | {} | {} | {} | {} | {} | {} | {} | {} | {} |".format(
                 r["model"], g("TP"), g("TN"), g("FP"), g("FN"), g("precision", "{:.3f}%"), g("recall", "{:.3f}%"),
                 g("f1", "{:.3f}%"), "`%s`" % r["log"]["name"].split(":")[-1].strip() if r["log"] else "**không có**",

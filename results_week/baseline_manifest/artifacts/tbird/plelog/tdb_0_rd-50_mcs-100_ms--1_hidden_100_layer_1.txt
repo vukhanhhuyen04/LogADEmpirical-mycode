@@ -1,0 +1,515 @@
+templates 2931
+set templates 2931 
+Generating/Loading template vocab finished, 2932 templates get.
+normalCount 641572
+abnormalCount 707
+Number of labelled normal instances is : 99551
+Number of unlabelled instances is : 449
+Train: 100000, Dev: 20000, Test: 522279
+Finish prepare dataset. time = 21.98
+Save Hdbscan results in experimental_results/full/random/tbird/20/plelog/train-7/rd-50_mcs-100_ms-100_random-6
+Start HDBSCAN Training.
+Min_cluster_size=100, min_samples = 100
+FastICA:
+Finished at 5.36
+HDBscan training finish, time = 179.326
+Option 0
+-1 label nor:62486
+-1 unlabel:449
+DBSCAN: TP: 449, TN: 0, FN: 0, FP: 0
+Classify finished, precision = 100.00, recall = 100.00, f = 100.00
+HDBscan result clustering finish, time = 205.253
+New dataset finishes. time = 205.25
+PULearn finished. time = 206.804
+Train : 100000, Dev : 20000, Test : 522279
+
+GPU using status: False
+Iteration: 0, total batch num: 196
+Step:0, ACC:57.03, Iter:0, batch:0, time:0.24, loss:0.69
+Step:5, ACC:92.58, Iter:0, batch:5, time:0.54, loss:0.09
+Step:10, ACC:95.72, Iter:0, batch:10, time:0.81, loss:0.01
+Step:15, ACC:96.85, Iter:0, batch:15, time:1.13, loss:0.05
+Step:20, ACC:97.40, Iter:0, batch:20, time:1.48, loss:0.08
+Step:25, ACC:97.81, Iter:0, batch:25, time:1.74, loss:0.06
+Step:30, ACC:98.09, Iter:0, batch:30, time:2.01, loss:0.06
+Step:35, ACC:98.30, Iter:0, batch:35, time:2.27, loss:0.04
+Step:40, ACC:98.45, Iter:0, batch:40, time:2.53, loss:0.03
+Step:45, ACC:98.59, Iter:0, batch:45, time:2.89, loss:0.02
+Step:50, ACC:98.68, Iter:0, batch:50, time:3.17, loss:0.03
+Step:55, ACC:98.78, Iter:0, batch:55, time:3.44, loss:0.03
+Step:60, ACC:98.82, Iter:0, batch:60, time:3.70, loss:0.05
+Step:65, ACC:98.87, Iter:0, batch:65, time:3.96, loss:0.05
+Step:70, ACC:98.91, Iter:0, batch:70, time:4.19, loss:0.02
+Step:75, ACC:98.95, Iter:0, batch:75, time:4.45, loss:0.03
+Step:80, ACC:99.00, Iter:0, batch:80, time:4.70, loss:0.00
+Step:85, ACC:99.04, Iter:0, batch:85, time:4.95, loss:0.02
+Step:90, ACC:99.06, Iter:0, batch:90, time:5.19, loss:0.00
+Step:95, ACC:99.07, Iter:0, batch:95, time:5.42, loss:0.03
+Step:100, ACC:99.11, Iter:0, batch:100, time:5.64, loss:0.01
+Step:105, ACC:99.15, Iter:0, batch:105, time:5.86, loss:0.01
+Step:110, ACC:99.17, Iter:0, batch:110, time:6.08, loss:0.01
+Step:115, ACC:99.18, Iter:0, batch:115, time:6.30, loss:0.01
+Step:120, ACC:99.20, Iter:0, batch:120, time:6.53, loss:0.01
+Step:125, ACC:99.21, Iter:0, batch:125, time:6.75, loss:0.00
+Step:130, ACC:99.22, Iter:0, batch:130, time:6.97, loss:0.02
+Step:135, ACC:99.22, Iter:0, batch:135, time:7.20, loss:0.01
+Step:140, ACC:99.24, Iter:0, batch:140, time:7.42, loss:0.01
+Step:145, ACC:99.25, Iter:0, batch:145, time:7.64, loss:0.00
+Step:150, ACC:99.27, Iter:0, batch:150, time:7.86, loss:0.03
+Step:155, ACC:99.28, Iter:0, batch:155, time:8.08, loss:0.00
+Step:160, ACC:99.29, Iter:0, batch:160, time:8.30, loss:0.02
+Step:165, ACC:99.30, Iter:0, batch:165, time:8.52, loss:0.03
+Step:170, ACC:99.32, Iter:0, batch:170, time:8.74, loss:0.00
+Step:175, ACC:99.33, Iter:0, batch:175, time:8.96, loss:0.01
+Step:180, ACC:99.34, Iter:0, batch:180, time:9.18, loss:0.03
+Step:185, ACC:99.35, Iter:0, batch:185, time:9.40, loss:0.01
+Step:190, ACC:99.37, Iter:0, batch:190, time:9.60, loss:0.00
+Step:195, ACC:99.38, Iter:0, batch:195, time:9.81, loss:0.00
+Testing on dev set.
+TP: 42, TN: 19908, FN: 50, FP: 0
+Precision = 42 / 42 = 100.0000, Recall = 42 / 92 = 45.6522 F1 score = 62.6866, time = 1.24
+
+
+Exceed best f: history = 0.00, current = 62.69
+
+Training iter 0 finished in 11.07.
+Iteration: 1, total batch num: 196
+Step:196, ACC:99.80, Iter:1, batch:0, time:0.05, loss:0.02
+Step:201, ACC:99.61, Iter:1, batch:5, time:0.27, loss:0.01
+Step:206, ACC:99.75, Iter:1, batch:10, time:0.49, loss:0.01
+Step:211, ACC:99.77, Iter:1, batch:15, time:0.71, loss:0.02
+Step:216, ACC:99.80, Iter:1, batch:20, time:0.93, loss:0.00
+Step:221, ACC:99.80, Iter:1, batch:25, time:1.15, loss:0.00
+Step:226, ACC:99.80, Iter:1, batch:30, time:1.37, loss:0.00
+Step:231, ACC:99.82, Iter:1, batch:35, time:1.60, loss:0.00
+Step:236, ACC:99.82, Iter:1, batch:40, time:1.85, loss:0.00
+Step:241, ACC:99.81, Iter:1, batch:45, time:2.17, loss:0.01
+Step:246, ACC:99.80, Iter:1, batch:50, time:2.41, loss:0.00
+Step:251, ACC:99.81, Iter:1, batch:55, time:2.64, loss:0.00
+Step:256, ACC:99.80, Iter:1, batch:60, time:2.86, loss:0.01
+Step:261, ACC:99.81, Iter:1, batch:65, time:3.08, loss:0.01
+Step:266, ACC:99.80, Iter:1, batch:70, time:3.30, loss:0.01
+Step:271, ACC:99.80, Iter:1, batch:75, time:3.53, loss:0.00
+Step:276, ACC:99.80, Iter:1, batch:80, time:3.75, loss:0.00
+Step:281, ACC:99.79, Iter:1, batch:85, time:4.02, loss:0.01
+Step:286, ACC:99.79, Iter:1, batch:90, time:4.32, loss:0.00
+Step:291, ACC:99.79, Iter:1, batch:95, time:4.60, loss:0.00
+Step:296, ACC:99.80, Iter:1, batch:100, time:4.86, loss:0.01
+Step:301, ACC:99.80, Iter:1, batch:105, time:5.19, loss:0.00
+Step:306, ACC:99.80, Iter:1, batch:110, time:5.49, loss:0.02
+Step:311, ACC:99.80, Iter:1, batch:115, time:5.72, loss:0.01
+Step:316, ACC:99.80, Iter:1, batch:120, time:5.94, loss:0.02
+Step:321, ACC:99.80, Iter:1, batch:125, time:6.16, loss:0.00
+Step:326, ACC:99.80, Iter:1, batch:130, time:6.38, loss:0.01
+Step:331, ACC:99.81, Iter:1, batch:135, time:6.61, loss:0.00
+Step:336, ACC:99.81, Iter:1, batch:140, time:6.80, loss:0.00
+Step:341, ACC:99.81, Iter:1, batch:145, time:7.02, loss:0.01
+Step:346, ACC:99.81, Iter:1, batch:150, time:7.25, loss:0.00
+Step:351, ACC:99.81, Iter:1, batch:155, time:7.48, loss:0.01
+Step:356, ACC:99.81, Iter:1, batch:160, time:7.70, loss:0.00
+Step:361, ACC:99.81, Iter:1, batch:165, time:7.92, loss:0.00
+Step:366, ACC:99.81, Iter:1, batch:170, time:8.22, loss:0.00
+Step:371, ACC:99.81, Iter:1, batch:175, time:8.45, loss:0.00
+Step:376, ACC:99.82, Iter:1, batch:180, time:8.67, loss:0.00
+Step:381, ACC:99.82, Iter:1, batch:185, time:8.92, loss:0.00
+Step:386, ACC:99.82, Iter:1, batch:190, time:9.14, loss:0.00
+Step:391, ACC:99.82, Iter:1, batch:195, time:9.36, loss:0.00
+Testing on dev set.
+TP: 71, TN: 19902, FN: 21, FP: 6
+Precision = 71 / 77 = 92.2078, Recall = 71 / 92 = 77.1739 F1 score = 84.0237, time = 1.30
+
+
+Exceed best f: history = 62.69, current = 84.02
+
+Training iter 1 finished in 10.67.
+Iteration: 2, total batch num: 196
+Step:392, ACC:100.00, Iter:2, batch:0, time:0.06, loss:0.00
+Step:397, ACC:99.97, Iter:2, batch:5, time:0.29, loss:0.00
+Step:402, ACC:99.89, Iter:2, batch:10, time:0.65, loss:0.00
+Step:407, ACC:99.88, Iter:2, batch:15, time:0.87, loss:0.01
+Step:412, ACC:99.89, Iter:2, batch:20, time:1.09, loss:0.00
+Step:417, ACC:99.88, Iter:2, batch:25, time:1.29, loss:0.00
+Step:422, ACC:99.88, Iter:2, batch:30, time:1.54, loss:0.00
+Step:427, ACC:99.88, Iter:2, batch:35, time:1.78, loss:0.01
+Step:432, ACC:99.85, Iter:2, batch:40, time:2.00, loss:0.01
+Step:437, ACC:99.85, Iter:2, batch:45, time:2.24, loss:0.00
+Step:442, ACC:99.86, Iter:2, batch:50, time:2.47, loss:0.00
+Step:447, ACC:99.87, Iter:2, batch:55, time:2.71, loss:0.00
+Step:452, ACC:99.87, Iter:2, batch:60, time:3.01, loss:0.00
+Step:457, ACC:99.87, Iter:2, batch:65, time:3.26, loss:0.00
+Step:462, ACC:99.86, Iter:2, batch:70, time:3.49, loss:0.02
+Step:467, ACC:99.85, Iter:2, batch:75, time:3.72, loss:0.01
+Step:472, ACC:99.86, Iter:2, batch:80, time:3.94, loss:0.00
+Step:477, ACC:99.86, Iter:2, batch:85, time:4.16, loss:0.00
+Step:482, ACC:99.86, Iter:2, batch:90, time:4.39, loss:0.02
+Step:487, ACC:99.86, Iter:2, batch:95, time:4.62, loss:0.01
+Step:492, ACC:99.86, Iter:2, batch:100, time:4.87, loss:0.01
+Step:497, ACC:99.86, Iter:2, batch:105, time:5.22, loss:0.00
+Step:502, ACC:99.86, Iter:2, batch:110, time:5.49, loss:0.02
+Step:507, ACC:99.86, Iter:2, batch:115, time:5.71, loss:0.00
+Step:512, ACC:99.87, Iter:2, batch:120, time:5.94, loss:0.00
+Step:517, ACC:99.86, Iter:2, batch:125, time:6.16, loss:0.00
+Step:522, ACC:99.87, Iter:2, batch:130, time:6.38, loss:0.00
+Step:527, ACC:99.87, Iter:2, batch:135, time:6.60, loss:0.01
+Step:532, ACC:99.87, Iter:2, batch:140, time:6.82, loss:0.01
+Step:537, ACC:99.86, Iter:2, batch:145, time:7.04, loss:0.00
+Step:542, ACC:99.86, Iter:2, batch:150, time:7.26, loss:0.00
+Step:547, ACC:99.86, Iter:2, batch:155, time:7.48, loss:0.01
+Step:552, ACC:99.86, Iter:2, batch:160, time:7.70, loss:0.00
+Step:557, ACC:99.86, Iter:2, batch:165, time:7.92, loss:0.00
+Step:562, ACC:99.86, Iter:2, batch:170, time:8.14, loss:0.01
+Step:567, ACC:99.86, Iter:2, batch:175, time:8.36, loss:0.00
+Step:572, ACC:99.86, Iter:2, batch:180, time:8.58, loss:0.02
+Step:577, ACC:99.86, Iter:2, batch:185, time:8.81, loss:0.02
+Step:582, ACC:99.86, Iter:2, batch:190, time:9.03, loss:0.00
+Step:587, ACC:99.86, Iter:2, batch:195, time:9.25, loss:0.00
+Testing on dev set.
+TP: 70, TN: 19908, FN: 22, FP: 0
+Precision = 70 / 70 = 100.0000, Recall = 70 / 92 = 76.0870 F1 score = 86.4198, time = 1.26
+
+
+Exceed best f: history = 84.02, current = 86.42
+
+Training iter 2 finished in 10.55.
+Iteration: 3, total batch num: 196
+Step:588, ACC:100.00, Iter:3, batch:0, time:0.05, loss:0.00
+Step:593, ACC:99.90, Iter:3, batch:5, time:0.27, loss:0.00
+Step:598, ACC:99.86, Iter:3, batch:10, time:0.49, loss:0.02
+Step:603, ACC:99.90, Iter:3, batch:15, time:0.71, loss:0.00
+Step:608, ACC:99.91, Iter:3, batch:20, time:0.93, loss:0.00
+Step:613, ACC:99.92, Iter:3, batch:25, time:1.15, loss:0.00
+Step:618, ACC:99.90, Iter:3, batch:30, time:1.36, loss:0.01
+Step:623, ACC:99.91, Iter:3, batch:35, time:1.58, loss:0.00
+Step:628, ACC:99.91, Iter:3, batch:40, time:1.80, loss:0.02
+Step:633, ACC:99.92, Iter:3, batch:45, time:2.02, loss:0.00
+Step:638, ACC:99.92, Iter:3, batch:50, time:2.24, loss:0.00
+Step:643, ACC:99.93, Iter:3, batch:55, time:2.46, loss:0.00
+Step:648, ACC:99.93, Iter:3, batch:60, time:2.67, loss:0.00
+Step:653, ACC:99.92, Iter:3, batch:65, time:2.89, loss:0.01
+Step:658, ACC:99.92, Iter:3, batch:70, time:3.11, loss:0.01
+Step:663, ACC:99.91, Iter:3, batch:75, time:3.33, loss:0.01
+Step:668, ACC:99.91, Iter:3, batch:80, time:3.54, loss:0.00
+Step:673, ACC:99.91, Iter:3, batch:85, time:3.76, loss:0.00
+Step:678, ACC:99.91, Iter:3, batch:90, time:3.98, loss:0.00
+Step:683, ACC:99.91, Iter:3, batch:95, time:4.20, loss:0.00
+Step:688, ACC:99.92, Iter:3, batch:100, time:4.42, loss:0.00
+Step:693, ACC:99.92, Iter:3, batch:105, time:4.63, loss:0.01
+Step:698, ACC:99.92, Iter:3, batch:110, time:4.82, loss:0.00
+Step:703, ACC:99.92, Iter:3, batch:115, time:5.04, loss:0.01
+Step:708, ACC:99.92, Iter:3, batch:120, time:5.26, loss:0.00
+Step:713, ACC:99.92, Iter:3, batch:125, time:5.48, loss:0.01
+Step:718, ACC:99.92, Iter:3, batch:130, time:5.70, loss:0.00
+Step:723, ACC:99.91, Iter:3, batch:135, time:5.91, loss:0.01
+Step:728, ACC:99.92, Iter:3, batch:140, time:6.13, loss:0.00
+Step:733, ACC:99.92, Iter:3, batch:145, time:6.35, loss:0.00
+Step:738, ACC:99.92, Iter:3, batch:150, time:6.57, loss:0.00
+Step:743, ACC:99.91, Iter:3, batch:155, time:6.79, loss:0.00
+Step:748, ACC:99.91, Iter:3, batch:160, time:7.00, loss:0.00
+Step:753, ACC:99.91, Iter:3, batch:165, time:7.22, loss:0.00
+Step:758, ACC:99.91, Iter:3, batch:170, time:7.44, loss:0.00
+Step:763, ACC:99.91, Iter:3, batch:175, time:7.66, loss:0.00
+Step:768, ACC:99.91, Iter:3, batch:180, time:7.89, loss:0.00
+Step:773, ACC:99.92, Iter:3, batch:185, time:8.11, loss:0.00
+Step:778, ACC:99.92, Iter:3, batch:190, time:8.33, loss:0.00
+Step:783, ACC:99.92, Iter:3, batch:195, time:8.56, loss:0.00
+Testing on dev set.
+TP: 82, TN: 19904, FN: 10, FP: 4
+Precision = 82 / 86 = 95.3488, Recall = 82 / 92 = 89.1304 F1 score = 92.1348, time = 1.30
+
+
+Exceed best f: history = 86.42, current = 92.13
+
+Training iter 3 finished in 9.88.
+Iteration: 4, total batch num: 196
+Step:784, ACC:100.00, Iter:4, batch:0, time:0.06, loss:0.00
+Step:789, ACC:99.93, Iter:4, batch:5, time:0.29, loss:0.00
+Step:794, ACC:99.91, Iter:4, batch:10, time:0.51, loss:0.00
+Step:799, ACC:99.91, Iter:4, batch:15, time:0.73, loss:0.00
+Step:804, ACC:99.93, Iter:4, batch:20, time:0.95, loss:0.00
+Step:809, ACC:99.92, Iter:4, batch:25, time:1.17, loss:0.03
+Step:814, ACC:99.92, Iter:4, batch:30, time:1.39, loss:0.00
+Step:819, ACC:99.92, Iter:4, batch:35, time:1.61, loss:0.00
+Step:824, ACC:99.92, Iter:4, batch:40, time:1.83, loss:0.00
+Step:829, ACC:99.92, Iter:4, batch:45, time:2.05, loss:0.01
+Step:834, ACC:99.91, Iter:4, batch:50, time:2.27, loss:0.00
+Step:839, ACC:99.92, Iter:4, batch:55, time:2.49, loss:0.00
+Step:844, ACC:99.92, Iter:4, batch:60, time:2.71, loss:0.00
+Step:849, ACC:99.92, Iter:4, batch:65, time:2.93, loss:0.01
+Step:854, ACC:99.91, Iter:4, batch:70, time:3.15, loss:0.00
+Step:859, ACC:99.91, Iter:4, batch:75, time:3.37, loss:0.00
+Step:864, ACC:99.91, Iter:4, batch:80, time:3.59, loss:0.00
+Step:869, ACC:99.92, Iter:4, batch:85, time:3.83, loss:0.00
+Step:874, ACC:99.91, Iter:4, batch:90, time:4.09, loss:0.00
+Step:879, ACC:99.92, Iter:4, batch:95, time:4.35, loss:0.00
+Step:884, ACC:99.92, Iter:4, batch:100, time:4.58, loss:0.00
+Step:889, ACC:99.92, Iter:4, batch:105, time:4.80, loss:0.01
+Step:894, ACC:99.92, Iter:4, batch:110, time:5.04, loss:0.00
+Step:899, ACC:99.92, Iter:4, batch:115, time:5.26, loss:0.00
+Step:904, ACC:99.92, Iter:4, batch:120, time:5.48, loss:0.00
+Step:909, ACC:99.92, Iter:4, batch:125, time:5.71, loss:0.00
+Step:914, ACC:99.92, Iter:4, batch:130, time:5.93, loss:0.00
+Step:919, ACC:99.92, Iter:4, batch:135, time:6.15, loss:0.00
+Step:924, ACC:99.92, Iter:4, batch:140, time:6.37, loss:0.00
+Step:929, ACC:99.92, Iter:4, batch:145, time:6.60, loss:0.00
+Step:934, ACC:99.92, Iter:4, batch:150, time:6.83, loss:0.01
+Step:939, ACC:99.92, Iter:4, batch:155, time:7.06, loss:0.00
+Step:944, ACC:99.92, Iter:4, batch:160, time:7.28, loss:0.01
+Step:949, ACC:99.92, Iter:4, batch:165, time:7.50, loss:0.00
+Step:954, ACC:99.92, Iter:4, batch:170, time:7.69, loss:0.00
+Step:959, ACC:99.92, Iter:4, batch:175, time:7.91, loss:0.00
+Step:964, ACC:99.92, Iter:4, batch:180, time:8.13, loss:0.02
+Step:969, ACC:99.92, Iter:4, batch:185, time:8.35, loss:0.00
+Step:974, ACC:99.92, Iter:4, batch:190, time:8.57, loss:0.00
+Step:979, ACC:99.92, Iter:4, batch:195, time:8.78, loss:0.00
+Testing on dev set.
+TP: 78, TN: 19908, FN: 14, FP: 0
+Precision = 78 / 78 = 100.0000, Recall = 78 / 92 = 84.7826 F1 score = 91.7647, time = 1.25
+
+
+Training iter 4 finished in 10.04.
+Iteration: 5, total batch num: 196
+Step:980, ACC:100.00, Iter:5, batch:0, time:0.05, loss:0.00
+Step:985, ACC:99.90, Iter:5, batch:5, time:0.27, loss:0.00
+Step:990, ACC:99.91, Iter:5, batch:10, time:0.50, loss:0.01
+Step:995, ACC:99.94, Iter:5, batch:15, time:0.73, loss:0.00
+Step:1000, ACC:99.93, Iter:5, batch:20, time:0.95, loss:0.01
+Step:1005, ACC:99.95, Iter:5, batch:25, time:1.17, loss:0.00
+Step:1010, ACC:99.96, Iter:5, batch:30, time:1.39, loss:0.00
+Step:1015, ACC:99.95, Iter:5, batch:35, time:1.61, loss:0.00
+Step:1020, ACC:99.94, Iter:5, batch:40, time:1.83, loss:0.00
+Step:1025, ACC:99.94, Iter:5, batch:45, time:2.05, loss:0.00
+Step:1030, ACC:99.95, Iter:5, batch:50, time:2.27, loss:0.01
+Step:1035, ACC:99.95, Iter:5, batch:55, time:2.49, loss:0.00
+Step:1040, ACC:99.95, Iter:5, batch:60, time:2.71, loss:0.00
+Step:1045, ACC:99.95, Iter:5, batch:65, time:2.93, loss:0.00
+Step:1050, ACC:99.95, Iter:5, batch:70, time:3.16, loss:0.00
+Step:1055, ACC:99.94, Iter:5, batch:75, time:3.39, loss:0.00
+Step:1060, ACC:99.94, Iter:5, batch:80, time:3.63, loss:0.00
+Step:1065, ACC:99.95, Iter:5, batch:85, time:3.85, loss:0.00
+Step:1070, ACC:99.94, Iter:5, batch:90, time:4.07, loss:0.00
+Step:1075, ACC:99.94, Iter:5, batch:95, time:4.29, loss:0.00
+Step:1080, ACC:99.94, Iter:5, batch:100, time:4.51, loss:0.00
+Step:1085, ACC:99.93, Iter:5, batch:105, time:4.73, loss:0.00
+Step:1090, ACC:99.93, Iter:5, batch:110, time:4.95, loss:0.02
+Step:1095, ACC:99.93, Iter:5, batch:115, time:5.17, loss:0.00
+Step:1100, ACC:99.93, Iter:5, batch:120, time:5.39, loss:0.00
+Step:1105, ACC:99.93, Iter:5, batch:125, time:5.61, loss:0.00
+Step:1110, ACC:99.93, Iter:5, batch:130, time:5.83, loss:0.00
+Step:1115, ACC:99.93, Iter:5, batch:135, time:6.05, loss:0.00
+Step:1120, ACC:99.94, Iter:5, batch:140, time:6.27, loss:0.00
+Step:1125, ACC:99.93, Iter:5, batch:145, time:6.49, loss:0.03
+Step:1130, ACC:99.93, Iter:5, batch:150, time:6.71, loss:0.00
+Step:1135, ACC:99.93, Iter:5, batch:155, time:6.93, loss:0.00
+Step:1140, ACC:99.93, Iter:5, batch:160, time:7.15, loss:0.00
+Step:1145, ACC:99.93, Iter:5, batch:165, time:7.38, loss:0.00
+Step:1150, ACC:99.93, Iter:5, batch:170, time:7.57, loss:0.00
+Step:1155, ACC:99.93, Iter:5, batch:175, time:7.80, loss:0.00
+Step:1160, ACC:99.93, Iter:5, batch:180, time:8.02, loss:0.01
+Step:1165, ACC:99.93, Iter:5, batch:185, time:8.24, loss:0.00
+Step:1170, ACC:99.93, Iter:5, batch:190, time:8.46, loss:0.00
+Step:1175, ACC:99.93, Iter:5, batch:195, time:8.67, loss:0.00
+Testing on dev set.
+TP: 81, TN: 19897, FN: 11, FP: 11
+Precision = 81 / 92 = 88.0435, Recall = 81 / 92 = 88.0435 F1 score = 88.0435, time = 1.26
+
+
+Training iter 5 finished in 9.93.
+Iteration: 6, total batch num: 196
+Step:1176, ACC:100.00, Iter:6, batch:0, time:0.05, loss:0.00
+Step:1181, ACC:99.90, Iter:6, batch:5, time:0.28, loss:0.00
+Step:1186, ACC:99.93, Iter:6, batch:10, time:0.50, loss:0.00
+Step:1191, ACC:99.95, Iter:6, batch:15, time:0.71, loss:0.00
+Step:1196, ACC:99.93, Iter:6, batch:20, time:0.93, loss:0.00
+Step:1201, ACC:99.94, Iter:6, batch:25, time:1.16, loss:0.00
+Step:1206, ACC:99.93, Iter:6, batch:30, time:1.38, loss:0.00
+Step:1211, ACC:99.93, Iter:6, batch:35, time:1.60, loss:0.00
+Step:1216, ACC:99.93, Iter:6, batch:40, time:1.81, loss:0.01
+Step:1221, ACC:99.93, Iter:6, batch:45, time:2.03, loss:0.00
+Step:1226, ACC:99.93, Iter:6, batch:50, time:2.26, loss:0.00
+Step:1231, ACC:99.93, Iter:6, batch:55, time:2.48, loss:0.00
+Step:1236, ACC:99.94, Iter:6, batch:60, time:2.70, loss:0.00
+Step:1241, ACC:99.94, Iter:6, batch:65, time:2.92, loss:0.00
+Step:1246, ACC:99.93, Iter:6, batch:70, time:3.13, loss:0.00
+Step:1251, ACC:99.94, Iter:6, batch:75, time:3.35, loss:0.00
+Step:1256, ACC:99.93, Iter:6, batch:80, time:3.57, loss:0.02
+Step:1261, ACC:99.93, Iter:6, batch:85, time:3.79, loss:0.00
+Step:1266, ACC:99.93, Iter:6, batch:90, time:4.01, loss:0.00
+Step:1271, ACC:99.93, Iter:6, batch:95, time:4.23, loss:0.00
+Step:1276, ACC:99.94, Iter:6, batch:100, time:4.45, loss:0.00
+Step:1281, ACC:99.94, Iter:6, batch:105, time:4.67, loss:0.00
+Step:1286, ACC:99.94, Iter:6, batch:110, time:4.88, loss:0.00
+Step:1291, ACC:99.94, Iter:6, batch:115, time:5.10, loss:0.00
+Step:1296, ACC:99.94, Iter:6, batch:120, time:5.32, loss:0.00
+Step:1301, ACC:99.94, Iter:6, batch:125, time:5.54, loss:0.00
+Step:1306, ACC:99.94, Iter:6, batch:130, time:5.76, loss:0.00
+Step:1311, ACC:99.94, Iter:6, batch:135, time:5.98, loss:0.00
+Step:1316, ACC:99.94, Iter:6, batch:140, time:6.21, loss:0.01
+Step:1321, ACC:99.94, Iter:6, batch:145, time:6.43, loss:0.00
+Step:1326, ACC:99.94, Iter:6, batch:150, time:6.65, loss:0.00
+Step:1331, ACC:99.94, Iter:6, batch:155, time:6.87, loss:0.00
+Step:1336, ACC:99.94, Iter:6, batch:160, time:7.09, loss:0.00
+Step:1341, ACC:99.94, Iter:6, batch:165, time:7.30, loss:0.00
+Step:1346, ACC:99.94, Iter:6, batch:170, time:7.52, loss:0.00
+Step:1351, ACC:99.94, Iter:6, batch:175, time:7.71, loss:0.00
+Step:1356, ACC:99.94, Iter:6, batch:180, time:7.93, loss:0.00
+Step:1361, ACC:99.94, Iter:6, batch:185, time:8.16, loss:0.00
+Step:1366, ACC:99.94, Iter:6, batch:190, time:8.38, loss:0.02
+Step:1371, ACC:99.94, Iter:6, batch:195, time:8.60, loss:0.00
+Testing on dev set.
+TP: 79, TN: 19906, FN: 13, FP: 2
+Precision = 79 / 81 = 97.5309, Recall = 79 / 92 = 85.8696 F1 score = 91.3295, time = 1.25
+
+
+Training iter 6 finished in 9.85.
+Iteration: 7, total batch num: 196
+Step:1372, ACC:100.00, Iter:7, batch:0, time:0.05, loss:0.00
+Step:1377, ACC:99.97, Iter:7, batch:5, time:0.27, loss:0.00
+Step:1382, ACC:99.95, Iter:7, batch:10, time:0.49, loss:0.01
+Step:1387, ACC:99.95, Iter:7, batch:15, time:0.71, loss:0.00
+Step:1392, ACC:99.96, Iter:7, batch:20, time:0.93, loss:0.00
+Step:1397, ACC:99.95, Iter:7, batch:25, time:1.15, loss:0.01
+Step:1402, ACC:99.96, Iter:7, batch:30, time:1.37, loss:0.00
+Step:1407, ACC:99.96, Iter:7, batch:35, time:1.59, loss:0.00
+Step:1412, ACC:99.96, Iter:7, batch:40, time:1.83, loss:0.00
+Step:1417, ACC:99.95, Iter:7, batch:45, time:2.06, loss:0.00
+Step:1422, ACC:99.95, Iter:7, batch:50, time:2.25, loss:0.00
+Step:1427, ACC:99.94, Iter:7, batch:55, time:2.47, loss:0.01
+Step:1432, ACC:99.94, Iter:7, batch:60, time:2.70, loss:0.00
+Step:1437, ACC:99.94, Iter:7, batch:65, time:2.92, loss:0.00
+Step:1442, ACC:99.94, Iter:7, batch:70, time:3.15, loss:0.01
+Step:1447, ACC:99.94, Iter:7, batch:75, time:3.45, loss:0.00
+Step:1452, ACC:99.94, Iter:7, batch:80, time:3.68, loss:0.00
+Step:1457, ACC:99.95, Iter:7, batch:85, time:3.95, loss:0.00
+Step:1462, ACC:99.94, Iter:7, batch:90, time:4.18, loss:0.00
+Step:1467, ACC:99.94, Iter:7, batch:95, time:4.43, loss:0.01
+Step:1472, ACC:99.94, Iter:7, batch:100, time:4.68, loss:0.00
+Step:1477, ACC:99.94, Iter:7, batch:105, time:4.92, loss:0.00
+Step:1482, ACC:99.94, Iter:7, batch:110, time:5.17, loss:0.00
+Step:1487, ACC:99.94, Iter:7, batch:115, time:5.40, loss:0.00
+Step:1492, ACC:99.94, Iter:7, batch:120, time:5.62, loss:0.00
+Step:1497, ACC:99.94, Iter:7, batch:125, time:5.86, loss:0.00
+Step:1502, ACC:99.94, Iter:7, batch:130, time:6.10, loss:0.00
+Step:1507, ACC:99.94, Iter:7, batch:135, time:6.36, loss:0.00
+Step:1512, ACC:99.94, Iter:7, batch:140, time:6.61, loss:0.00
+Step:1517, ACC:99.94, Iter:7, batch:145, time:6.84, loss:0.00
+Step:1522, ACC:99.94, Iter:7, batch:150, time:7.08, loss:0.00
+Step:1527, ACC:99.94, Iter:7, batch:155, time:7.32, loss:0.00
+Step:1532, ACC:99.94, Iter:7, batch:160, time:7.58, loss:0.00
+Step:1537, ACC:99.94, Iter:7, batch:165, time:7.82, loss:0.00
+Step:1542, ACC:99.94, Iter:7, batch:170, time:8.05, loss:0.00
+Step:1547, ACC:99.94, Iter:7, batch:175, time:8.28, loss:0.00
+Step:1552, ACC:99.94, Iter:7, batch:180, time:8.52, loss:0.00
+Step:1557, ACC:99.94, Iter:7, batch:185, time:8.77, loss:0.00
+Step:1562, ACC:99.94, Iter:7, batch:190, time:9.03, loss:0.00
+Step:1567, ACC:99.94, Iter:7, batch:195, time:9.26, loss:0.00
+Testing on dev set.
+TP: 72, TN: 19908, FN: 20, FP: 0
+Precision = 72 / 72 = 100.0000, Recall = 72 / 92 = 78.2609 F1 score = 87.8049, time = 1.27
+
+
+Training iter 7 finished in 10.54.
+Iteration: 8, total batch num: 196
+Step:1568, ACC:99.80, Iter:8, batch:0, time:0.05, loss:0.00
+Step:1573, ACC:99.87, Iter:8, batch:5, time:0.28, loss:0.00
+Step:1578, ACC:99.91, Iter:8, batch:10, time:0.50, loss:0.00
+Step:1583, ACC:99.94, Iter:8, batch:15, time:0.71, loss:0.00
+Step:1588, ACC:99.93, Iter:8, batch:20, time:0.94, loss:0.00
+Step:1593, ACC:99.93, Iter:8, batch:25, time:1.15, loss:0.00
+Step:1598, ACC:99.92, Iter:8, batch:30, time:1.39, loss:0.00
+Step:1603, ACC:99.93, Iter:8, batch:35, time:1.61, loss:0.00
+Step:1608, ACC:99.94, Iter:8, batch:40, time:1.83, loss:0.00
+Step:1613, ACC:99.93, Iter:8, batch:45, time:2.05, loss:0.00
+Step:1618, ACC:99.93, Iter:8, batch:50, time:2.27, loss:0.00
+Step:1623, ACC:99.94, Iter:8, batch:55, time:2.50, loss:0.00
+Step:1628, ACC:99.94, Iter:8, batch:60, time:2.74, loss:0.00
+Step:1633, ACC:99.94, Iter:8, batch:65, time:2.97, loss:0.01
+Step:1638, ACC:99.94, Iter:8, batch:70, time:3.20, loss:0.00
+Step:1643, ACC:99.94, Iter:8, batch:75, time:3.41, loss:0.00
+Step:1648, ACC:99.94, Iter:8, batch:80, time:3.65, loss:0.00
+Step:1653, ACC:99.95, Iter:8, batch:85, time:3.90, loss:0.00
+Step:1658, ACC:99.95, Iter:8, batch:90, time:4.14, loss:0.00
+Step:1663, ACC:99.95, Iter:8, batch:95, time:4.46, loss:0.00
+Step:1668, ACC:99.95, Iter:8, batch:100, time:4.71, loss:0.00
+Step:1673, ACC:99.95, Iter:8, batch:105, time:4.95, loss:0.00
+Step:1678, ACC:99.95, Iter:8, batch:110, time:5.19, loss:0.00
+Step:1683, ACC:99.95, Iter:8, batch:115, time:5.42, loss:0.02
+Step:1688, ACC:99.94, Iter:8, batch:120, time:5.66, loss:0.00
+Step:1693, ACC:99.94, Iter:8, batch:125, time:5.98, loss:0.00
+Step:1698, ACC:99.94, Iter:8, batch:130, time:6.38, loss:0.00
+Step:1703, ACC:99.94, Iter:8, batch:135, time:6.76, loss:0.01
+Step:1708, ACC:99.94, Iter:8, batch:140, time:7.11, loss:0.00
+Step:1713, ACC:99.94, Iter:8, batch:145, time:7.43, loss:0.02
+Step:1718, ACC:99.94, Iter:8, batch:150, time:7.67, loss:0.00
+Step:1723, ACC:99.94, Iter:8, batch:155, time:7.93, loss:0.00
+Step:1728, ACC:99.94, Iter:8, batch:160, time:8.24, loss:0.01
+Step:1733, ACC:99.94, Iter:8, batch:165, time:8.52, loss:0.00
+Step:1738, ACC:99.94, Iter:8, batch:170, time:8.76, loss:0.00
+Step:1743, ACC:99.94, Iter:8, batch:175, time:8.99, loss:0.00
+Step:1748, ACC:99.94, Iter:8, batch:180, time:9.22, loss:0.01
+Step:1753, ACC:99.94, Iter:8, batch:185, time:9.45, loss:0.01
+Step:1758, ACC:99.94, Iter:8, batch:190, time:9.68, loss:0.01
+Step:1763, ACC:99.94, Iter:8, batch:195, time:9.91, loss:0.00
+Testing on dev set.
+TP: 78, TN: 19908, FN: 14, FP: 0
+Precision = 78 / 78 = 100.0000, Recall = 78 / 92 = 84.7826 F1 score = 91.7647, time = 1.45
+
+
+Training iter 8 finished in 11.36.
+Iteration: 9, total batch num: 196
+Step:1764, ACC:100.00, Iter:9, batch:0, time:0.06, loss:0.00
+Step:1769, ACC:99.97, Iter:9, batch:5, time:0.33, loss:0.00
+Step:1774, ACC:99.98, Iter:9, batch:10, time:0.58, loss:0.00
+Step:1779, ACC:99.96, Iter:9, batch:15, time:0.84, loss:0.00
+Step:1784, ACC:99.97, Iter:9, batch:20, time:1.09, loss:0.00
+Step:1789, ACC:99.96, Iter:9, batch:25, time:1.31, loss:0.00
+Step:1794, ACC:99.95, Iter:9, batch:30, time:1.59, loss:0.01
+Step:1799, ACC:99.95, Iter:9, batch:35, time:1.84, loss:0.00
+Step:1804, ACC:99.96, Iter:9, batch:40, time:2.07, loss:0.00
+Step:1809, ACC:99.96, Iter:9, batch:45, time:2.30, loss:0.00
+Step:1814, ACC:99.95, Iter:9, batch:50, time:2.53, loss:0.00
+Step:1819, ACC:99.95, Iter:9, batch:55, time:2.75, loss:0.00
+Step:1824, ACC:99.95, Iter:9, batch:60, time:2.98, loss:0.00
+Step:1829, ACC:99.96, Iter:9, batch:65, time:3.22, loss:0.00
+Step:1834, ACC:99.96, Iter:9, batch:70, time:3.46, loss:0.00
+Step:1839, ACC:99.95, Iter:9, batch:75, time:3.71, loss:0.00
+Step:1844, ACC:99.96, Iter:9, batch:80, time:3.98, loss:0.00
+Step:1849, ACC:99.96, Iter:9, batch:85, time:4.23, loss:0.00
+Step:1854, ACC:99.95, Iter:9, batch:90, time:4.47, loss:0.00
+Step:1859, ACC:99.96, Iter:9, batch:95, time:4.70, loss:0.00
+Step:1864, ACC:99.96, Iter:9, batch:100, time:4.93, loss:0.02
+Step:1869, ACC:99.95, Iter:9, batch:105, time:5.16, loss:0.02
+Step:1874, ACC:99.95, Iter:9, batch:110, time:5.39, loss:0.01
+Step:1879, ACC:99.95, Iter:9, batch:115, time:5.62, loss:0.00
+Step:1884, ACC:99.95, Iter:9, batch:120, time:5.84, loss:0.00
+Step:1889, ACC:99.95, Iter:9, batch:125, time:6.07, loss:0.00
+Step:1894, ACC:99.95, Iter:9, batch:130, time:6.36, loss:0.01
+Step:1899, ACC:99.95, Iter:9, batch:135, time:6.62, loss:0.00
+Step:1904, ACC:99.95, Iter:9, batch:140, time:6.86, loss:0.00
+Step:1909, ACC:99.95, Iter:9, batch:145, time:7.09, loss:0.00
+Step:1914, ACC:99.95, Iter:9, batch:150, time:7.33, loss:0.00
+Step:1919, ACC:99.95, Iter:9, batch:155, time:7.57, loss:0.00
+Step:1924, ACC:99.95, Iter:9, batch:160, time:7.81, loss:0.02
+Step:1929, ACC:99.95, Iter:9, batch:165, time:8.05, loss:0.00
+Step:1934, ACC:99.95, Iter:9, batch:170, time:8.30, loss:0.00
+Step:1939, ACC:99.95, Iter:9, batch:175, time:8.57, loss:0.00
+Step:1944, ACC:99.95, Iter:9, batch:180, time:8.81, loss:0.00
+Step:1949, ACC:99.95, Iter:9, batch:185, time:9.03, loss:0.00
+Step:1954, ACC:99.95, Iter:9, batch:190, time:9.25, loss:0.00
+Step:1959, ACC:99.95, Iter:9, batch:195, time:9.47, loss:0.00
+Testing on dev set.
+TP: 80, TN: 19907, FN: 12, FP: 1
+Precision = 80 / 81 = 98.7654, Recall = 80 / 92 = 86.9565 F1 score = 92.4855, time = 1.26
+
+
+Exceed best f: history = 92.13, current = 92.49
+
+Training iter 9 finished in 10.78.
+Training process finished in 10.78, start testing final model on testing set.
+TP: 105, TN: 522041, FN: 61, FP: 72
+Precision = 105 / 177 = 59.3220, Recall = 105 / 166 = 63.2530 F1 score = 61.2245, time = 35.40
+Train finished, start testing based on the best model chosen by dev set.
+
+TP: 105, TN: 522041, FN: 61, FP: 72
+Precision = 105 / 177 = 59.3220, Recall = 105 / 166 = 63.2530 F1 score = 61.2245, time = 33.92
+TP: 33, TN: 99931, FN: 15, FP: 18
+Precision = 33 / 51 = 64.7059, Recall = 33 / 48 = 68.7500 Specificity = 99931 / 99949 = 0.9998 F1 score = 66.6667, time = 37.87

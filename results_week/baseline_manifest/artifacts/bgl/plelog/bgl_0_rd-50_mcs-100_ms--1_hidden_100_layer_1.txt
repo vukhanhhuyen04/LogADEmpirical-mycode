@@ -1,0 +1,310 @@
+templates 1775
+set templates 1772 
+Generating/Loading template vocab finished, 1773 templates get.
+normalCount 98361
+abnormalCount 11218
+Number of labelled normal instances is : 59534
+Number of unlabelled instances is : 6527
+Train: 66061, Dev: 13024, Test: 30494
+Finish prepare dataset. time = 7.27
+Save Hdbscan results in experimental_results/full/random/bgl/20/plelog/train-7/rd-50_mcs-100_ms-100_random-6
+Start HDBSCAN Training.
+Min_cluster_size=100, min_samples = 100
+FastICA:
+Finished at 2.84
+HDBscan training finish, time = 73.660
+Option 0
+-1 label nor:33547
+-1 unlabel:4635
+DBSCAN: TP: 5816, TN: 0, FN: 711, FP: 0
+Classify finished, precision = 100.00, recall = 89.11, f = 94.24
+HDBscan result clustering finish, time = 159.654
+New dataset finishes. time = 159.65
+PULearn finished. time = 160.428
+Train : 66061, Dev : 13024, Test : 30494
+
+GPU using status: False
+Iteration: 0, total batch num: 17
+Step:0, ACC:54.61, Iter:0, batch:0, time:0.79, loss:0.67
+Step:5, ACC:85.01, Iter:0, batch:5, time:2.66, loss:0.24
+Step:10, ACC:88.34, Iter:0, batch:10, time:4.49, loss:0.21
+Step:15, ACC:89.90, Iter:0, batch:15, time:6.01, loss:0.17
+Testing on dev set.
+TP: 673, TN: 11723, FN: 458, FP: 170
+Precision = 673 / 843 = 79.8339, Recall = 673 / 1131 = 59.5049 F1 score = 68.1864, time = 0.90
+
+
+Exceed best f: history = 0.00, current = 68.19
+
+Training iter 0 finished in 7.29.
+Iteration: 1, total batch num: 17
+Step:17, ACC:94.73, Iter:1, batch:0, time:0.37, loss:0.15
+Step:22, ACC:94.85, Iter:1, batch:5, time:2.23, loss:0.14
+Step:27, ACC:95.26, Iter:1, batch:10, time:4.12, loss:0.11
+Step:32, ACC:95.62, Iter:1, batch:15, time:5.65, loss:0.10
+Testing on dev set.
+TP: 888, TN: 11819, FN: 243, FP: 74
+Precision = 888 / 962 = 92.3077, Recall = 888 / 1131 = 78.5146 F1 score = 84.8543, time = 0.89
+
+
+Exceed best f: history = 68.19, current = 84.85
+
+Training iter 1 finished in 6.92.
+Iteration: 2, total batch num: 17
+Step:34, ACC:96.70, Iter:2, batch:0, time:0.42, loss:0.10
+Step:39, ACC:97.22, Iter:2, batch:5, time:2.26, loss:0.08
+Step:44, ACC:97.45, Iter:2, batch:10, time:3.79, loss:0.06
+Step:49, ACC:97.68, Iter:2, batch:15, time:5.63, loss:0.06
+Testing on dev set.
+TP: 1022, TN: 11849, FN: 109, FP: 44
+Precision = 1022 / 1066 = 95.8724, Recall = 1022 / 1131 = 90.3625 F1 score = 93.0360, time = 0.90
+
+
+Exceed best f: history = 84.85, current = 93.04
+
+Training iter 2 finished in 6.91.
+Iteration: 3, total batch num: 17
+Step:51, ACC:97.92, Iter:3, batch:0, time:0.38, loss:0.07
+Step:56, ACC:98.20, Iter:3, batch:5, time:2.46, loss:0.06
+Step:61, ACC:98.35, Iter:3, batch:10, time:4.77, loss:0.06
+Step:66, ACC:98.43, Iter:3, batch:15, time:6.68, loss:0.04
+Testing on dev set.
+TP: 1025, TN: 11871, FN: 106, FP: 22
+Precision = 1025 / 1047 = 97.8988, Recall = 1025 / 1131 = 90.6278 F1 score = 94.1230, time = 0.92
+
+
+Exceed best f: history = 93.04, current = 94.12
+
+Training iter 3 finished in 8.01.
+Iteration: 4, total batch num: 17
+Step:68, ACC:98.34, Iter:4, batch:0, time:0.39, loss:0.07
+Step:73, ACC:98.59, Iter:4, batch:5, time:1.98, loss:0.05
+Step:78, ACC:98.60, Iter:4, batch:10, time:3.87, loss:0.05
+Step:83, ACC:98.60, Iter:4, batch:15, time:5.81, loss:0.05
+Testing on dev set.
+TP: 1007, TN: 11885, FN: 124, FP: 8
+Precision = 1007 / 1015 = 99.2118, Recall = 1007 / 1131 = 89.0363 F1 score = 93.8490, time = 0.91
+
+
+Training iter 4 finished in 7.09.
+Iteration: 5, total batch num: 17
+Step:85, ACC:98.51, Iter:5, batch:0, time:0.37, loss:0.05
+Step:90, ACC:98.65, Iter:5, batch:5, time:2.22, loss:0.05
+Step:95, ACC:98.70, Iter:5, batch:10, time:4.06, loss:0.04
+Step:100, ACC:98.70, Iter:5, batch:15, time:5.90, loss:0.04
+Testing on dev set.
+TP: 962, TN: 11888, FN: 169, FP: 5
+Precision = 962 / 967 = 99.4829, Recall = 962 / 1131 = 85.0575 F1 score = 91.7064, time = 0.89
+
+
+Training iter 5 finished in 6.84.
+Iteration: 6, total batch num: 17
+Step:102, ACC:98.24, Iter:6, batch:0, time:0.37, loss:0.06
+Step:107, ACC:98.61, Iter:6, batch:5, time:2.21, loss:0.05
+Step:112, ACC:98.65, Iter:6, batch:10, time:3.73, loss:0.04
+Step:117, ACC:98.68, Iter:6, batch:15, time:5.56, loss:0.05
+Testing on dev set.
+TP: 1022, TN: 11883, FN: 109, FP: 10
+Precision = 1022 / 1032 = 99.0310, Recall = 1022 / 1131 = 90.3625 F1 score = 94.4984, time = 0.89
+
+
+Exceed best f: history = 94.12, current = 94.50
+
+Training iter 6 finished in 6.82.
+Iteration: 7, total batch num: 17
+Step:119, ACC:98.90, Iter:7, batch:0, time:0.38, loss:0.04
+Step:124, ACC:98.86, Iter:7, batch:5, time:2.21, loss:0.03
+Step:129, ACC:98.79, Iter:7, batch:10, time:4.09, loss:0.05
+Step:134, ACC:98.81, Iter:7, batch:15, time:5.63, loss:0.05
+Testing on dev set.
+TP: 1035, TN: 11875, FN: 96, FP: 18
+Precision = 1035 / 1053 = 98.2906, Recall = 1035 / 1131 = 91.5119 F1 score = 94.7802, time = 0.88
+
+
+Exceed best f: history = 94.50, current = 94.78
+
+Training iter 7 finished in 6.89.
+Iteration: 8, total batch num: 17
+Step:136, ACC:98.58, Iter:8, batch:0, time:0.38, loss:0.05
+Step:141, ACC:98.79, Iter:8, batch:5, time:2.25, loss:0.04
+Step:146, ACC:98.76, Iter:8, batch:10, time:3.78, loss:0.05
+Step:151, ACC:98.83, Iter:8, batch:15, time:5.63, loss:0.04
+Testing on dev set.
+TP: 1009, TN: 11878, FN: 122, FP: 15
+Precision = 1009 / 1024 = 98.5352, Recall = 1009 / 1131 = 89.2131 F1 score = 93.6427, time = 0.90
+
+
+Training iter 8 finished in 6.90.
+Iteration: 9, total batch num: 17
+Step:153, ACC:99.00, Iter:9, batch:0, time:0.37, loss:0.04
+Step:158, ACC:98.79, Iter:9, batch:5, time:2.21, loss:0.05
+Step:163, ACC:98.88, Iter:9, batch:10, time:4.04, loss:0.04
+Step:168, ACC:98.88, Iter:9, batch:15, time:5.90, loss:0.05
+Testing on dev set.
+TP: 992, TN: 11882, FN: 139, FP: 11
+Precision = 992 / 1003 = 98.9033, Recall = 992 / 1131 = 87.7100 F1 score = 92.9709, time = 0.89
+
+
+Training iter 9 finished in 6.84.
+Training process finished in 6.84, start testing final model on testing set.
+TP: 3298, TN: 26084, FN: 262, FP: 850
+Precision = 3298 / 4148 = 79.5082, Recall = 3298 / 3560 = 92.6404 F1 score = 85.5734, time = 2.14
+Train finished, start testing based on the best model chosen by dev set.
+
+TP: 3351, TN: 25859, FN: 209, FP: 1075
+Precision = 3351 / 4426 = 75.7117, Recall = 3351 / 3560 = 94.1292 F1 score = 83.9219, time = 2.17
+TP: 2905, TN: 42140, FN: 101, FP: 1989
+Precision = 2905 / 4894 = 59.3584, Recall = 2905 / 3006 = 96.6401 Specificity = 42140 / 44129 = 0.9549 F1 score = 73.5443, time = 4.06
+templates 1775
+set templates 1772 
+Generating/Loading template vocab finished, 1773 templates get.
+normalCount 98361
+abnormalCount 11218
+Number of labelled normal instances is : 59534
+Number of unlabelled instances is : 6527
+Train: 66061, Dev: 13024, Test: 30494
+Finish prepare dataset. time = 5.79
+Save Hdbscan results in experimental_results/full/random/bgl/20/plelog/train-7/rd-50_mcs-100_ms-100_random-6
+Start HDBSCAN Training.
+Min_cluster_size=100, min_samples = 100
+load: experimental_results/full/random/bgl/20/plelog/train-7/rd-50_mcs-100_ms-100_random-6/HDBscan_result.txt
+Option 0
+-1 label nor:33547
+-1 unlabel:4635
+DBSCAN: TP: 5808, TN: 0, FN: 719, FP: 0
+Classify finished, precision = 100.00, recall = 88.98, f = 94.17
+HDBscan result clustering finish, time = 96.102
+New dataset finishes. time = 96.10
+PULearn finished. time = 96.485
+Train : 66061, Dev : 13024, Test : 30494
+
+GPU using status: False
+Iteration: 0, total batch num: 17
+Step:0, ACC:85.96, Iter:0, batch:0, time:0.58, loss:0.60
+Step:5, ACC:90.24, Iter:0, batch:5, time:2.09, loss:0.21
+Step:10, ACC:91.69, Iter:0, batch:10, time:3.89, loss:0.17
+Step:15, ACC:92.63, Iter:0, batch:15, time:5.70, loss:0.16
+Testing on dev set.
+TP: 702, TN: 11858, FN: 429, FP: 35
+Precision = 702 / 737 = 95.2510, Recall = 702 / 1131 = 62.0690 F1 score = 75.1606, time = 0.88
+
+
+Exceed best f: history = 0.00, current = 75.16
+
+Training iter 0 finished in 6.95.
+Iteration: 1, total batch num: 17
+Step:17, ACC:95.39, Iter:1, batch:0, time:0.51, loss:0.15
+Step:22, ACC:95.46, Iter:1, batch:5, time:2.38, loss:0.14
+Step:27, ACC:95.61, Iter:1, batch:10, time:4.29, loss:0.12
+Step:32, ACC:95.84, Iter:1, batch:15, time:6.18, loss:0.11
+Testing on dev set.
+TP: 820, TN: 11863, FN: 311, FP: 30
+Precision = 820 / 850 = 96.4706, Recall = 820 / 1131 = 72.5022 F1 score = 82.7865, time = 0.88
+
+
+Exceed best f: history = 75.16, current = 82.79
+
+Training iter 1 finished in 7.12.
+Iteration: 2, total batch num: 17
+Step:34, ACC:96.00, Iter:2, batch:0, time:0.37, loss:0.11
+Step:39, ACC:96.60, Iter:2, batch:5, time:2.19, loss:0.10
+Step:44, ACC:96.80, Iter:2, batch:10, time:4.00, loss:0.09
+Step:49, ACC:96.92, Iter:2, batch:15, time:5.82, loss:0.09
+Testing on dev set.
+TP: 1006, TN: 11850, FN: 125, FP: 43
+Precision = 1006 / 1049 = 95.9009, Recall = 1006 / 1131 = 88.9478 F1 score = 92.2936, time = 0.87
+
+
+Exceed best f: history = 82.79, current = 92.29
+
+Training iter 2 finished in 6.75.
+Iteration: 3, total batch num: 17
+Step:51, ACC:97.29, Iter:3, batch:0, time:0.37, loss:0.09
+Step:56, ACC:97.44, Iter:3, batch:5, time:2.19, loss:0.08
+Step:61, ACC:97.47, Iter:3, batch:10, time:3.68, loss:0.09
+Step:66, ACC:97.50, Iter:3, batch:15, time:5.49, loss:0.08
+Testing on dev set.
+TP: 1055, TN: 11852, FN: 76, FP: 41
+Precision = 1055 / 1096 = 96.2591, Recall = 1055 / 1131 = 93.2803 F1 score = 94.7463, time = 0.87
+
+
+Exceed best f: history = 92.29, current = 94.75
+
+Training iter 3 finished in 6.74.
+Iteration: 4, total batch num: 17
+Step:68, ACC:97.71, Iter:4, batch:0, time:0.37, loss:0.08
+Step:73, ACC:97.55, Iter:4, batch:5, time:1.86, loss:0.09
+Step:78, ACC:97.58, Iter:4, batch:10, time:3.77, loss:0.08
+Step:83, ACC:97.64, Iter:4, batch:15, time:5.58, loss:0.07
+Testing on dev set.
+TP: 1006, TN: 11880, FN: 125, FP: 13
+Precision = 1006 / 1019 = 98.7242, Recall = 1006 / 1131 = 88.9478 F1 score = 93.5814, time = 0.87
+
+
+Training iter 4 finished in 6.82.
+Iteration: 5, total batch num: 17
+Step:85, ACC:97.46, Iter:5, batch:0, time:0.37, loss:0.08
+Step:90, ACC:97.76, Iter:5, batch:5, time:1.86, loss:0.07
+Step:95, ACC:97.74, Iter:5, batch:10, time:3.66, loss:0.08
+Step:100, ACC:97.77, Iter:5, batch:15, time:5.99, loss:0.08
+Testing on dev set.
+TP: 1078, TN: 11870, FN: 53, FP: 23
+Precision = 1078 / 1101 = 97.9110, Recall = 1078 / 1131 = 95.3139 F1 score = 96.5950, time = 0.87
+
+
+Exceed best f: history = 94.75, current = 96.59
+
+Training iter 5 finished in 7.23.
+Iteration: 6, total batch num: 17
+Step:102, ACC:97.78, Iter:6, batch:0, time:0.36, loss:0.08
+Step:107, ACC:97.79, Iter:6, batch:5, time:2.17, loss:0.08
+Step:112, ACC:97.89, Iter:6, batch:10, time:3.98, loss:0.08
+Step:117, ACC:97.85, Iter:6, batch:15, time:5.48, loss:0.07
+Testing on dev set.
+TP: 1084, TN: 11863, FN: 47, FP: 30
+Precision = 1084 / 1114 = 97.3070, Recall = 1084 / 1131 = 95.8444 F1 score = 96.5702, time = 0.87
+
+
+Training iter 6 finished in 6.71.
+Iteration: 7, total batch num: 17
+Step:119, ACC:98.29, Iter:7, batch:0, time:0.37, loss:0.06
+Step:124, ACC:97.96, Iter:7, batch:5, time:1.86, loss:0.08
+Step:129, ACC:97.95, Iter:7, batch:10, time:3.67, loss:0.07
+Step:134, ACC:97.98, Iter:7, batch:15, time:5.48, loss:0.07
+Testing on dev set.
+TP: 1072, TN: 11874, FN: 59, FP: 19
+Precision = 1072 / 1091 = 98.2585, Recall = 1072 / 1131 = 94.7834 F1 score = 96.4896, time = 0.87
+
+
+Training iter 7 finished in 6.71.
+Iteration: 8, total batch num: 17
+Step:136, ACC:97.97, Iter:8, batch:0, time:0.37, loss:0.07
+Step:141, ACC:98.05, Iter:8, batch:5, time:2.18, loss:0.06
+Step:146, ACC:98.04, Iter:8, batch:10, time:3.67, loss:0.06
+Step:151, ACC:98.01, Iter:8, batch:15, time:5.48, loss:0.06
+Testing on dev set.
+TP: 1062, TN: 11875, FN: 69, FP: 18
+Precision = 1062 / 1080 = 98.3333, Recall = 1062 / 1131 = 93.8992 F1 score = 96.0651, time = 0.88
+
+
+Training iter 8 finished in 6.72.
+Iteration: 9, total batch num: 17
+Step:153, ACC:98.14, Iter:9, batch:0, time:0.37, loss:0.06
+Step:158, ACC:97.91, Iter:9, batch:5, time:1.86, loss:0.04
+Step:163, ACC:97.95, Iter:9, batch:10, time:3.68, loss:0.07
+Step:168, ACC:97.94, Iter:9, batch:15, time:5.49, loss:0.07
+Testing on dev set.
+TP: 1061, TN: 11880, FN: 70, FP: 13
+Precision = 1061 / 1074 = 98.7896, Recall = 1061 / 1131 = 93.8108 F1 score = 96.2358, time = 0.88
+
+
+Training iter 9 finished in 6.73.
+Training process finished in 6.73, start testing final model on testing set.
+TP: 3308, TN: 26656, FN: 252, FP: 278
+Precision = 3308 / 3586 = 92.2476, Recall = 3308 / 3560 = 92.9213 F1 score = 92.5833, time = 2.04
+Train finished, start testing based on the best model chosen by dev set.
+
+TP: 3347, TN: 26009, FN: 213, FP: 925
+Precision = 3347 / 4272 = 78.3474, Recall = 3347 / 3560 = 94.0169 F1 score = 85.4699, time = 2.32
+TP: 2895, TN: 42216, FN: 111, FP: 1913
+Precision = 2895 / 4808 = 60.2121, Recall = 2895 / 3006 = 96.3074 Specificity = 42216 / 44129 = 0.9566 F1 score = 74.0978, time = 3.44

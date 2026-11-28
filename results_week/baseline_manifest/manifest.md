@@ -13,9 +13,9 @@ Cột *Dự đoán*: dự đoán từng cửa sổ tái tạo bằng suy luận 
 | LogAnomaly | 2912 | 26180 | 17949 | 94 | 13.959% | 96.873% | 24.402% | `run_logs/loganomaly_20261003_235349.log` | `c44a813637…` (3.4 MB) | khớp log (47135 cửa sổ) |
 | LogRobust | 2889 | 43963 | 166 | 117 | 94.566% | 96.108% | 95.331% | `run_logs/logrobust_20261001_160459.log` | `4b019cc8cb…` (3.5 MB) | khớp log (47135 cửa sổ) |
 | CNN | 2926 | 42375 | 1754 | 80 | 62.521% | 97.339% | 76.138% | `run_logs/cnn_20261001_215920.log` | `5b0fe0d9c4…` (1.9 MB) | khớp log (47135 cửa sổ) |
-| PLELog | – | – | – | – | 60.212% | 96.307% | 74.098% | `run_logs/plelog_20261004_111908.log` | `1cb52482d2…` (3.1 MB) | không tái tạo |
+| PLELog | 2895 | 42216 | 1913 | 111 | 60.212% | 96.307% | 74.098% | `run_logs/plelog_20261004_111908.log` | `1cb52482d2…` (3.1 MB) | chưa tái tạo (có số đếm) |
 
-- **PLELog:** PLELog chỉ in Precision/Recall/Specificity/F1 (không in TP/TN/FP/FN); không có dự đoán tái tạo.
+- **PLELog:** TP/TN/FP/FN lấy từ file logger riêng của PLELog `logs/bgl_0_rd-50_mcs-100_ms--1_hidden_100_layer_1` (copy: artifacts/bgl/plelog/); stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. Chưa có dự đoán từng cửa sổ.
 
 ## Thunderbird
 
@@ -25,7 +25,7 @@ Cột *Dự đoán*: dự đoán từng cửa sổ tái tạo bằng suy luận 
 | LogAnomaly | 48 | 55663 | 44286 | 0 | 0.108% | 100.000% | 0.216% | `../../results_week/loganomaly_tbird_kaggle/test_part0..9.log (10 files)` | `8115488b7c…` (7.8 MB) | khớp log (99997 cửa sổ) |
 | LogRobust | 42 | 99945 | 4 | 6 | 91.304% | 87.500% | 89.362% | `run_logs/logrobust_tbird_20261009_231613.log` | `423623cde0…` (3.5 MB) | khớp log (99997 cửa sổ) |
 | CNN | 34 | 99943 | 6 | 14 | 85.000% | 70.833% | 77.273% | `run_logs/eval_cnn_tbird.log` | `b9e180a721…` (1.9 MB) | khớp log (99997 cửa sổ) |
-| PLELog | – | – | – | – | 64.706% | 68.750% | 66.667% | `run_logs/plelog_tbird_20261009_073548.log` | `81bd8a3f4a…` (4.5 MB) | không tái tạo |
+| PLELog | 33 | 99931 | 18 | 15 | 64.706% | 68.750% | 66.667% | `run_logs/plelog_tbird_20261009_073548.log` | `81bd8a3f4a…` (4.5 MB) | chưa tái tạo (có số đếm) |
 
 - **DeepLog:** Có 3 log deeplog_tbird: ...193216 (14 KB, chạy dở), ...193321, ...214639 (dùng). Chỉ 214639 là log có kết quả cuối được báo cáo.
 
@@ -33,7 +33,7 @@ Cột *Dự đoán*: dự đoán từng cửa sổ tái tạo bằng suy luận 
 
 - **CNN:** Log huấn luyện cnn_tbird_20261010_033425.log không có dòng kết quả cuối; kết quả lấy từ eval_cnn_tbird.log (chạy đánh giá lại).
 
-- **PLELog:** PLELog chỉ in Precision/Recall/Specificity/F1 (không in TP/TN/FP/FN); không có dự đoán tái tạo.
+- **PLELog:** TP/TN/FP/FN lấy từ file logger riêng của PLELog `logs/tdb_0_rd-50_mcs-100_ms--1_hidden_100_layer_1` (copy: artifacts/tbird/plelog/); stdout chỉ in Precision/Recall/Specificity/F1, và Precision tính từ số đếm khớp stdout. Chưa có dự đoán từng cửa sổ.
 
 ## Tệp dùng chung
 
