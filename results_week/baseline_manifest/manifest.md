@@ -22,7 +22,7 @@ Cột *Dự đoán*: dự đoán từng cửa sổ tái tạo bằng suy luận 
 | Mô hình | TP | TN | FP | FN | Precision | Recall | F1 | Log gốc | Checkpoint (sha256) | Dự đoán |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|---|
 | DeepLog | 48 | 43915 | 56034 | 0 | 0.086% | 100.000% | 0.171% | `run_logs/deeplog_tbird_20261008_214639.log` | `9b1bf0fb23…` (2.7 MB) | khớp log (99997 cửa sổ) |
-| LogAnomaly | 48 | 55663 | 44286 | 0 | 0.108% | 100.000% | 0.216% | `../../results_week/loganomaly_tbird_kaggle/test_part0..9.log (10 files)` | `8115488b7c…` (7.8 MB) | – |
+| LogAnomaly | 48 | 55663 | 44286 | 0 | 0.108% | 100.000% | 0.216% | `../../results_week/loganomaly_tbird_kaggle/test_part0..9.log (10 files)` | `8115488b7c…` (7.8 MB) | khớp log (99997 cửa sổ) |
 | LogRobust | 42 | 99945 | 4 | 6 | 91.304% | 87.500% | 89.362% | `run_logs/logrobust_tbird_20261009_231613.log` | `423623cde0…` (3.5 MB) | khớp log (99997 cửa sổ) |
 | CNN | 34 | 99943 | 6 | 14 | 85.000% | 70.833% | 77.273% | `run_logs/eval_cnn_tbird.log` | `b9e180a721…` (1.9 MB) | khớp log (99997 cửa sổ) |
 | PLELog | – | – | – | – | 64.706% | 68.750% | 66.667% | `run_logs/plelog_tbird_20261009_073548.log` | `81bd8a3f4a…` (4.5 MB) | không tái tạo |

@@ -1,0 +1,27 @@
+{
+  "dataset": "tbird",
+  "model": "loganomaly",
+  "config": "/kaggle/input/datasets/<user>/loganomaly-tbird-regen/regen/model/parameters.txt",
+  "checkpoint": "/kaggle/input/datasets/<user>/loganomaly-tbird-regen/regen/model/loganomaly.pth",
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "n_test_windows": 99997,
+  "recomputed": {
+    "TP": 48,
+    "TN": 55663,
+    "FP": 44286,
+    "FN": 0
+  },
+  "original_log": "loganomaly_tbird_kaggle/test_part*.log",
+  "original": {
+    "TP": 48,
+    "TN": 55663,
+    "FP": 44286,
+    "FN": 0
+  },
+  "match": true,
+  "seconds": 1004.5,
+  "rule": "flag = score(max rank of next template over sub-windows) > g",
+  "g": 9,
+  "best_threshold_in_log": 9
+}

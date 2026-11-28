@@ -1,0 +1,1015 @@
+config: /kaggle/input/datasets/<user>/loganomaly-tbird-regen/regen/model/parameters.txt | checkpoint: /kaggle/input/datasets/<user>/loganomaly-tbird-regen/regen/model/loganomaly.pth | vocab size 2511
+test windows 99997 unique 80840 abnormal 48
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  400/80840 windows done (14s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  800/80840 windows done (22s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  1200/80840 windows done (27s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  1600/80840 windows done (32s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  2000/80840 windows done (39s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  2400/80840 windows done (45s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  2800/80840 windows done (52s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  3200/80840 windows done (57s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  3600/80840 windows done (61s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  4000/80840 windows done (66s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  4400/80840 windows done (72s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  4800/80840 windows done (77s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  5200/80840 windows done (81s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  5600/80840 windows done (87s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  6000/80840 windows done (92s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  6400/80840 windows done (97s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  6800/80840 windows done (101s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  7200/80840 windows done (106s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  7600/80840 windows done (112s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  8000/80840 windows done (117s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  8400/80840 windows done (122s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  8800/80840 windows done (128s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  9200/80840 windows done (133s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  9600/80840 windows done (137s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  10000/80840 windows done (142s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  10400/80840 windows done (146s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  10800/80840 windows done (151s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  11200/80840 windows done (155s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  11600/80840 windows done (160s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  12000/80840 windows done (165s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  12400/80840 windows done (169s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  12800/80840 windows done (174s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  13200/80840 windows done (179s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  13600/80840 windows done (184s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  14000/80840 windows done (188s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  14400/80840 windows done (193s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  14800/80840 windows done (199s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  15200/80840 windows done (204s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  15600/80840 windows done (210s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  16000/80840 windows done (215s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  16400/80840 windows done (219s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  16800/80840 windows done (224s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  17200/80840 windows done (229s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  17600/80840 windows done (234s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  18000/80840 windows done (238s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  18400/80840 windows done (244s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  18800/80840 windows done (250s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  19200/80840 windows done (255s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  19600/80840 windows done (261s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  20000/80840 windows done (266s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  20400/80840 windows done (271s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  20800/80840 windows done (276s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  21200/80840 windows done (280s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  21600/80840 windows done (285s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  22000/80840 windows done (290s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  22400/80840 windows done (295s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  22800/80840 windows done (300s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  23200/80840 windows done (305s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  23600/80840 windows done (310s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  24000/80840 windows done (315s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  24400/80840 windows done (319s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  24800/80840 windows done (325s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  25200/80840 windows done (330s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  25600/80840 windows done (335s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  26000/80840 windows done (340s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  26400/80840 windows done (345s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  26800/80840 windows done (350s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  27200/80840 windows done (355s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  27600/80840 windows done (360s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  28000/80840 windows done (364s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  28400/80840 windows done (369s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  28800/80840 windows done (374s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  29200/80840 windows done (379s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  29600/80840 windows done (384s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  30000/80840 windows done (389s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  30400/80840 windows done (394s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  30800/80840 windows done (399s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  31200/80840 windows done (403s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  31600/80840 windows done (407s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  32000/80840 windows done (412s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  32400/80840 windows done (417s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  32800/80840 windows done (422s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  33200/80840 windows done (426s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  33600/80840 windows done (431s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  34000/80840 windows done (436s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  34400/80840 windows done (441s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  34800/80840 windows done (446s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  35200/80840 windows done (451s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  35600/80840 windows done (456s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  36000/80840 windows done (461s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  36400/80840 windows done (466s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  36800/80840 windows done (472s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  37200/80840 windows done (477s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  37600/80840 windows done (482s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  38000/80840 windows done (487s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  38400/80840 windows done (492s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  38800/80840 windows done (496s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  39200/80840 windows done (501s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  39600/80840 windows done (506s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  40000/80840 windows done (510s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  40400/80840 windows done (515s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  40800/80840 windows done (519s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  41200/80840 windows done (524s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  41600/80840 windows done (529s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  42000/80840 windows done (534s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  42400/80840 windows done (539s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  42800/80840 windows done (544s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  43200/80840 windows done (549s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  43600/80840 windows done (554s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  44000/80840 windows done (558s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  44400/80840 windows done (563s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  44800/80840 windows done (567s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  45200/80840 windows done (572s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  45600/80840 windows done (577s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  46000/80840 windows done (582s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  46400/80840 windows done (587s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  46800/80840 windows done (592s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  47200/80840 windows done (596s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  47600/80840 windows done (601s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  48000/80840 windows done (606s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  48400/80840 windows done (611s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  48800/80840 windows done (616s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  49200/80840 windows done (621s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  49600/80840 windows done (627s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  50000/80840 windows done (632s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  50400/80840 windows done (637s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  50800/80840 windows done (642s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  51200/80840 windows done (646s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  51600/80840 windows done (652s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  52000/80840 windows done (656s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  52400/80840 windows done (661s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  52800/80840 windows done (665s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  53200/80840 windows done (671s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  53600/80840 windows done (676s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  54000/80840 windows done (680s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  54400/80840 windows done (685s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  54800/80840 windows done (690s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  55200/80840 windows done (695s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  55600/80840 windows done (699s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  56000/80840 windows done (704s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  56400/80840 windows done (709s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  56800/80840 windows done (714s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  57200/80840 windows done (718s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  57600/80840 windows done (723s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  58000/80840 windows done (728s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  58400/80840 windows done (733s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  58800/80840 windows done (737s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  59200/80840 windows done (742s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  59600/80840 windows done (747s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  60000/80840 windows done (752s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  60400/80840 windows done (757s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  60800/80840 windows done (762s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  61200/80840 windows done (767s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  61600/80840 windows done (771s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  62000/80840 windows done (776s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  62400/80840 windows done (781s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  62800/80840 windows done (786s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  63200/80840 windows done (790s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  63600/80840 windows done (795s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  64000/80840 windows done (800s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  64400/80840 windows done (805s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  64800/80840 windows done (809s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  65200/80840 windows done (814s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  65600/80840 windows done (819s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  66000/80840 windows done (824s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  66400/80840 windows done (829s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  66800/80840 windows done (833s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  67200/80840 windows done (838s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  67600/80840 windows done (843s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  68000/80840 windows done (849s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  68400/80840 windows done (854s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  68800/80840 windows done (858s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  69200/80840 windows done (863s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  69600/80840 windows done (868s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  70000/80840 windows done (873s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  70400/80840 windows done (878s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  70800/80840 windows done (882s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  71200/80840 windows done (887s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  71600/80840 windows done (892s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  72000/80840 windows done (897s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  72400/80840 windows done (902s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  72800/80840 windows done (907s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  73200/80840 windows done (912s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  73600/80840 windows done (916s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  74000/80840 windows done (921s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  74400/80840 windows done (926s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  74800/80840 windows done (931s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  75200/80840 windows done (936s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  75600/80840 windows done (941s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  76000/80840 windows done (945s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  76400/80840 windows done (950s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  76800/80840 windows done (955s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  77200/80840 windows done (960s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  77600/80840 windows done (965s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  78000/80840 windows done (969s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  78400/80840 windows done (974s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  78800/80840 windows done (979s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  79200/80840 windows done (984s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  79600/80840 windows done (989s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  80000/80840 windows done (994s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  80400/80840 windows done (999s)
+processed 100 lines
+processed 200 lines
+processed 300 lines
+processed 400 lines
+  80800/80840 windows done (1003s)
+  80840/80840 windows done (1004s)
+recomputed  TP/TN/FP/FN = (48, 55663, 44286, 0)
+original log TP/TN/FP/FN = (48, 55663, 44286, 0) -> MATCH
